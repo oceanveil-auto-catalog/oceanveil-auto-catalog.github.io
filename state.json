@@ -1,7 +1,48 @@
 {
   "version": 2,
-  "updated_utc": "2026-11-29T11:57:17+00:00",
+  "updated_utc": "2026-11-30T00:23:00+00:00",
   "titles": {
+    "583": {
+      "name": "LAGRANGE – The Flower of Rin-ne -",
+      "romaji": "Rinne no Raguranje",
+      "japanese": "輪廻のラグランジェ",
+      "summary": "Madoka Kyono is an energetic girl who is full of passion. As the proud, and only, member of the Kamogawa Girls High School Jersey Club, she goes around helping people in need. But Madokas life is turned upside down when she is suddenly asked by a mysterious girl named Lan to pilot a robot. Motivated by her desire to protect the people and city of Kamogawa, Madoka agrees to pilot the resurrected Vox robot to fight against extraterrestrials that have come to attack Earth.",
+      "rating": "pg",
+      "simulcast": false,
+      "completed": false,
+      "start_at": "2026-11-29T15:00:00.000-08:00",
+      "season": "",
+      "episodes": 0,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "6477",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/6477/large.jpg",
+        "episodes": 12,
+        "tmdb_type": "tv",
+        "tmdb_id": "42972",
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "tmdb:42972",
+        "imdb_id": "tt2176885",
+        "tvdb_id": "254662",
+        "description": "Madoka is the lone member of her school's Jersey Club. She is one day recruited by a mysterious girl named Lan to pilot the robot \"Vox\" and protect her city from space invaders. They are joined by a third girl, Muginami, who has a different goal than Ran. Meanwhile, they still don't know their enemies' true goal, or what \"Rinne\" might be.",
+        "poster": "https://image.tmdb.org/t/p/w500/nQNfa0BGj4MVcNeJ1zyGRYVhiqt.jpg",
+        "background": "https://image.tmdb.org/t/p/original/phcPuBdGvkmiu4UjsxkaMjbVlhG.jpg",
+        "releaseInfo": "2012",
+        "genres": [
+          "Animation",
+          "Action & Adventure",
+          "Comedy",
+          "Sci-Fi & Fantasy"
+        ],
+        "tmdb_rating": 5.8,
+        "refresh_after": "2026-12-07",
+        "v": 4
+      }
+    },
     "582": {
       "name": "[Dub] Hands off: Sawaranaide Kotesashi-kun",
       "romaji": "Sawaranaide Kotesashi kun",
@@ -14,7 +55,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -41,6 +82,45 @@
         "v": 4
       }
     },
+    "567": {
+      "name": "Amazing Nurse Nanako",
+      "romaji": "Nanako kaitai shinsho",
+      "japanese": "菜々子解体新書",
+      "summary": "Nanako is an inept apprentice nurse to the brilliant young Dr. Kyoji. For some reason, Nanako is always being targeted by various elements which makes Nanako wonder if she has done anything wrong. But there are certain secrets to Nanako's past that only Dr. Kyoji and his family know about.",
+      "rating": "age_16_plus",
+      "simulcast": false,
+      "completed": false,
+      "start_at": "2026-11-25T12:00:00.000-08:00",
+      "season": "Subtitle",
+      "episodes": 0,
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "723",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/723/large.jpg",
+        "episodes": 6,
+        "tmdb_type": "tv",
+        "tmdb_id": "18960",
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "tmdb:18960",
+        "imdb_id": "tt0331581",
+        "tvdb_id": "84957",
+        "description": "Nanako Shichigusa (16) works as a maid in the hospital of Dr. Kyogi Ogami. Nanako is a classic ditzy slapstick protagonist who tends to accidentally break things and do everything wrong. Ogami treats her frequently in a cruel or heartless manner—threatening her, yelling at her and even subjecting her to physical abuse—yet at the climax of every episode he comes through to rescue her from whatever predicament she got herself into. Much of the series revolves around the relationship between Nanako and Ogami—his mean veneer, her faith in him, and how he alternates between the evil mad scientist archetype and the knight in shining armor archetype.",
+        "poster": "https://image.tmdb.org/t/p/w500/tAk7iDTzuiz9BlhSfXUDM4HcV0S.jpg",
+        "background": "https://image.tmdb.org/t/p/original/sovPUhop8P5UnjrsHVOVwScvmyr.jpg",
+        "releaseInfo": "1999",
+        "genres": [
+          "Animation",
+          "Comedy"
+        ],
+        "tmdb_rating": 5.2,
+        "refresh_after": "2026-12-03",
+        "v": 4
+      }
+    },
     "568": {
       "name": "[Dub] Amazing Nurse Nanako",
       "romaji": "Nanako kaitai shinsho",
@@ -53,7 +133,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -77,71 +157,6 @@
         ],
         "tmdb_rating": 5.2,
         "refresh_after": "2026-12-03",
-        "v": 4
-      }
-    },
-    "567": {
-      "name": "Amazing Nurse Nanako",
-      "romaji": "Nanako kaitai shinsho",
-      "japanese": "菜々子解体新書",
-      "summary": "Nanako is an inept apprentice nurse to the brilliant young Dr. Kyoji. For some reason, Nanako is always being targeted by various elements which makes Nanako wonder if she has done anything wrong. But there are certain secrets to Nanako's past that only Dr. Kyoji and his family know about.",
-      "rating": "age_16_plus",
-      "simulcast": false,
-      "completed": false,
-      "start_at": "2026-11-25T12:00:00.000-08:00",
-      "season": "Subtitle",
-      "episodes": 0,
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "723",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/723/large.jpg",
-        "episodes": 6,
-        "tmdb_type": "tv",
-        "tmdb_id": "18960",
-        "method": "kitsu-fribb",
-        "confidence": 1.0,
-        "id": "tmdb:18960",
-        "imdb_id": "tt0331581",
-        "tvdb_id": "84957",
-        "description": "Nanako Shichigusa (16) works as a maid in the hospital of Dr. Kyogi Ogami. Nanako is a classic ditzy slapstick protagonist who tends to accidentally break things and do everything wrong. Ogami treats her frequently in a cruel or heartless manner—threatening her, yelling at her and even subjecting her to physical abuse—yet at the climax of every episode he comes through to rescue her from whatever predicament she got herself into. Much of the series revolves around the relationship between Nanako and Ogami—his mean veneer, her faith in him, and how he alternates between the evil mad scientist archetype and the knight in shining armor archetype.",
-        "poster": "https://image.tmdb.org/t/p/w500/tAk7iDTzuiz9BlhSfXUDM4HcV0S.jpg",
-        "background": "https://image.tmdb.org/t/p/original/sovPUhop8P5UnjrsHVOVwScvmyr.jpg",
-        "releaseInfo": "1999",
-        "genres": [
-          "Animation",
-          "Comedy"
-        ],
-        "tmdb_rating": 5.2,
-        "refresh_after": "2026-12-03",
-        "v": 4
-      }
-    },
-    "563": {
-      "name": "Ai No Kusabi",
-      "romaji": "Ai no Kusabi",
-      "japanese": "間の楔",
-      "summary": "The color of one’s hair determines social class on Amoi, and Iason Mink sits at the top of the pecking order as a \"blondie.\"  He draws unwanted scrutiny when he chooses to take on a \"pet\" with dark hair.  There are no taboos against those in the upper classes staking claim to lower-class, dark-haired, citizens, but the intensity of the  relationship begins to draw dangerous societal concerns.",
-      "rating": "age_16_plus",
-      "simulcast": false,
-      "completed": false,
-      "start_at": "2026-11-21T20:00:00.000-08:00",
-      "season": "Subtitle",
-      "episodes": 0,
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-29",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "649",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/649/large.jpg",
-        "episodes": 2,
-        "method": "kitsu-fribb",
-        "confidence": 1.0,
-        "id": "kitsu:649",
-        "refresh_after": "2026-11-29",
         "v": 4
       }
     },
@@ -157,9 +172,35 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
+      "enrichment": {
+        "kitsu_id": "649",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/649/large.jpg",
+        "episodes": 2,
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "kitsu:649",
+        "v": 4,
+        "refresh_after": "2026-12-07"
+      }
+    },
+    "563": {
+      "name": "Ai No Kusabi",
+      "romaji": "Ai no Kusabi",
+      "japanese": "間の楔",
+      "summary": "The color of one’s hair determines social class on Amoi, and Iason Mink sits at the top of the pecking order as a \"blondie.\"  He draws unwanted scrutiny when he chooses to take on a \"pet\" with dark hair.  There are no taboos against those in the upper classes staking claim to lower-class, dark-haired, citizens, but the intensity of the  relationship begins to draw dangerous societal concerns.",
+      "rating": "age_16_plus",
+      "simulcast": false,
+      "completed": false,
+      "start_at": "2026-11-21T20:00:00.000-08:00",
+      "season": "Subtitle",
+      "episodes": 0,
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-30",
+      "nsfw": false,
+      "dubbed": false,
       "enrichment": {
         "kitsu_id": "649",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/649/large.jpg",
@@ -183,7 +224,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -224,7 +265,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -265,7 +306,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -303,7 +344,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -327,7 +368,7 @@
         "tmdb_rating": 5.9,
         "episodes": 12,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       }
     },
     "560": {
@@ -342,7 +383,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -383,7 +424,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -423,7 +464,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -462,7 +503,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -501,7 +542,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -530,6 +571,45 @@
         "refresh_after": "2026-12-01"
       }
     },
+    "546": {
+      "name": "[Dub] Eiken",
+      "romaji": "Eiken",
+      "japanese": "エイケン(Dub)",
+      "summary": "The story depicts the life of schoolboy Densuke Mifune after he is forced into the mysterious Eiken Club.  Will he overcome the wall of women that stands between him and true love?",
+      "rating": "age_13_plus",
+      "simulcast": false,
+      "completed": true,
+      "start_at": "2026-10-27T15:00:00.000-07:00",
+      "season": "Dubbed",
+      "episodes": 0,
+      "first_seen": "2026-10-28",
+      "last_seen": "2026-11-30",
+      "nsfw": false,
+      "dubbed": true,
+      "enrichment": {
+        "kitsu_id": "703",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/703/large.jpg",
+        "episodes": 2,
+        "tmdb_type": "tv",
+        "tmdb_id": "34840",
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "tmdb:34840",
+        "imdb_id": "tt0944093",
+        "tvdb_id": "79711",
+        "description": "Densuke just enrolled at the exclusive Zashono Academy. He's eager to participate in extracurricular activities, but never expected to join the mysterious Eiken Club. Strangely enough, every other member is a busty co-ed, and many of the club activities involve bikinis. But Densuke isn't interested in anyone but the the shy and beautiful Chiharu. Will he overcome the wall of women that stand between him and true love?",
+        "poster": "https://image.tmdb.org/t/p/w500/giohCfXtmSOL4z6H05tf8nMro0H.jpg",
+        "background": "https://image.tmdb.org/t/p/original/lrtP7hbRQ9ECKc9UzEaWfb2R9q9.jpg",
+        "releaseInfo": "2003",
+        "genres": [
+          "Animation",
+          "Comedy"
+        ],
+        "tmdb_rating": 4.2,
+        "v": 4,
+        "refresh_after": "2026-12-07"
+      }
+    },
     "545": {
       "name": "Eiken",
       "romaji": "Eiken",
@@ -542,7 +622,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -569,45 +649,6 @@
         "refresh_after": "2026-12-06"
       }
     },
-    "546": {
-      "name": "[Dub] Eiken",
-      "romaji": "Eiken",
-      "japanese": "エイケン(Dub)",
-      "summary": "The story depicts the life of schoolboy Densuke Mifune after he is forced into the mysterious Eiken Club.  Will he overcome the wall of women that stands between him and true love?",
-      "rating": "age_13_plus",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-10-27T15:00:00.000-07:00",
-      "season": "Dubbed",
-      "episodes": 0,
-      "first_seen": "2026-10-28",
-      "last_seen": "2026-11-29",
-      "nsfw": false,
-      "dubbed": true,
-      "enrichment": {
-        "kitsu_id": "703",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/703/large.jpg",
-        "episodes": 2,
-        "tmdb_type": "tv",
-        "tmdb_id": "34840",
-        "method": "kitsu-fribb",
-        "confidence": 1.0,
-        "id": "tmdb:34840",
-        "imdb_id": "tt0944093",
-        "tvdb_id": "79711",
-        "description": "Densuke just enrolled at the exclusive Zashono Academy. He's eager to participate in extracurricular activities, but never expected to join the mysterious Eiken Club. Strangely enough, every other member is a busty co-ed, and many of the club activities involve bikinis. But Densuke isn't interested in anyone but the the shy and beautiful Chiharu. Will he overcome the wall of women that stand between him and true love?",
-        "poster": "https://image.tmdb.org/t/p/w500/giohCfXtmSOL4z6H05tf8nMro0H.jpg",
-        "background": "https://image.tmdb.org/t/p/original/lrtP7hbRQ9ECKc9UzEaWfb2R9q9.jpg",
-        "releaseInfo": "2003",
-        "genres": [
-          "Animation",
-          "Comedy"
-        ],
-        "tmdb_rating": 4.2,
-        "v": 4,
-        "refresh_after": "2026-11-28"
-      }
-    },
     "543": {
       "name": "CODE-E",
       "romaji": "CODE-E",
@@ -620,7 +661,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -648,21 +689,21 @@
         "refresh_after": "2026-12-05"
       }
     },
-    "540": {
-      "name": "[Dub] Magical Witch Punie Chan",
+    "539": {
+      "name": "Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠(Dub)",
+      "japanese": "大魔法峠",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Dubbed",
+      "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
-      "dubbed": true,
+      "dubbed": false,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -688,21 +729,21 @@
         "refresh_after": "2026-12-05"
       }
     },
-    "539": {
-      "name": "Magical Witch Punie Chan",
+    "540": {
+      "name": "[Dub] Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠",
+      "japanese": "大魔法峠(Dub)",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Subtitle",
+      "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
-      "dubbed": false,
+      "dubbed": true,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -740,7 +781,7 @@
       "season": "OVA",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -782,7 +823,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -823,7 +864,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -864,7 +905,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -904,7 +945,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -942,45 +983,6 @@
         "refresh_after": "2026-12-05"
       }
     },
-    "538": {
-      "name": "My Girlfriend's Friend",
-      "romaji": "Kanojo no tomodachi",
-      "summary": "My first cute girlfriend ever. But her friend who's curvier than my girlfriend started seducing me… What would you do if your girlfriend's friend made a move on you like this? A captivating tale of forbidden love by Jura, the overwhelmingly popular manga artist on Young Magazine Web, now adapted into a TV anime.",
-      "rating": "age_16_plus",
-      "simulcast": true,
-      "completed": false,
-      "start_at": "2026-10-04T09:05:00.000-07:00",
-      "season": "",
-      "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "background": "https://image.tmdb.org/t/p/original/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-        "confidence": 1.0,
-        "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?",
-        "genres": [
-          "Animation",
-          "Drama"
-        ],
-        "id": "tmdb:336654",
-        "imdb_id": "tt43650454",
-        "kitsu_id": "50752",
-        "kitsu_poster": "https://media.kitsu.app/anime/50752/poster_image/large-fc121e575ea0dbfd069f0100e4e180f9.jpeg",
-        "method": "kitsu-fribb",
-        "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
-        "releaseInfo": "2026",
-        "tmdb_id": "336654",
-        "tmdb_rating": 6.7,
-        "tmdb_type": "tv",
-        "tvdb_id": "477658",
-        "episodes": 12,
-        "v": 4,
-        "refresh_after": "2026-12-06"
-      },
-      "japanese": "彼女の友達（OA)",
-      "episodes": 0
-    },
     "536": {
       "name": "[Dub]The Lonely Snow Widow and the Cursed Ring",
       "romaji": "Hitozukiai ga nigate na miboujin no yukionna-san to noroi no yubiwa",
@@ -991,7 +993,7 @@
       "start_at": "2026-10-04T09:05:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1028,6 +1030,45 @@
       "japanese": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪(Dub)（OA)",
       "episodes": 0
     },
+    "538": {
+      "name": "My Girlfriend's Friend",
+      "romaji": "Kanojo no tomodachi",
+      "summary": "My first cute girlfriend ever. But her friend who's curvier than my girlfriend started seducing me… What would you do if your girlfriend's friend made a move on you like this? A captivating tale of forbidden love by Jura, the overwhelmingly popular manga artist on Young Magazine Web, now adapted into a TV anime.",
+      "rating": "age_16_plus",
+      "simulcast": true,
+      "completed": false,
+      "start_at": "2026-10-04T09:05:00.000-07:00",
+      "season": "",
+      "first_seen": "2026-10-13",
+      "last_seen": "2026-11-30",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "background": "https://image.tmdb.org/t/p/original/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
+        "confidence": 1.0,
+        "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?",
+        "genres": [
+          "Animation",
+          "Drama"
+        ],
+        "id": "tmdb:336654",
+        "imdb_id": "tt43650454",
+        "kitsu_id": "50752",
+        "kitsu_poster": "https://media.kitsu.app/anime/50752/poster_image/large-fc121e575ea0dbfd069f0100e4e180f9.jpeg",
+        "method": "kitsu-fribb",
+        "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
+        "releaseInfo": "2026",
+        "tmdb_id": "336654",
+        "tmdb_rating": 6.7,
+        "tmdb_type": "tv",
+        "tvdb_id": "477658",
+        "episodes": 12,
+        "v": 4,
+        "refresh_after": "2026-12-06"
+      },
+      "japanese": "彼女の友達（OA)",
+      "episodes": 0
+    },
     "534": {
       "name": "[Dub]Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls!",
       "romaji": "Mausukasoru de genjitsu wo sousadekiruyouninattanode, onnanoko wo ippai kurikku shimasu",
@@ -1038,7 +1079,7 @@
       "start_at": "2026-10-04T09:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1055,7 +1096,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/y3gE67auOFwfS4zLTFKu4VZvb1a.jpg",
         "releaseInfo": "2026",
         "tmdb_id": "334779",
-        "tmdb_rating": 6.333,
+        "tmdb_rating": 5.8,
         "tmdb_type": "tv",
         "tvdb_id": "473125",
         "anilist_id": "206774",
@@ -1071,7 +1112,7 @@
         ],
         "anilist_year": "2026",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす(Dub)（OA)",
       "episodes": 0
@@ -1088,7 +1129,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1130,7 +1171,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1169,7 +1210,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1210,7 +1251,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1254,7 +1295,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1291,7 +1332,7 @@
       "start_at": "2026-09-18T18:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1322,7 +1363,7 @@
         ],
         "anilist_year": "2022",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "ハーレムきゃんぷっ！(OA)(Dub)",
       "episodes": 0
@@ -1339,7 +1380,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1388,7 +1429,7 @@
       "season": "Season3",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1425,7 +1466,7 @@
       "start_at": "2026-09-11T01:05:00.000-07:00",
       "season": "Subtitle",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1442,7 +1483,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/dYJOSnFf9O9hDcTbSyZPQb5Xnb8.jpg",
         "releaseInfo": "2026",
         "tmdb_id": "334504",
-        "tmdb_rating": 7.3,
+        "tmdb_rating": 7.833,
         "tmdb_type": "tv",
         "tvdb_id": "478562",
         "kitsu_id": "50740",
@@ -1457,7 +1498,7 @@
         ],
         "anilist_year": "2026",
         "v": 4,
-        "refresh_after": "2026-11-28"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪（OA)",
       "episodes": 0
@@ -1472,7 +1513,7 @@
       "start_at": "2026-09-11T01:00:00.000-07:00",
       "season": "Subtitle",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1522,7 +1563,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1560,7 +1601,7 @@
       "start_at": "2026-09-03T10:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1581,10 +1622,10 @@
           "Animation",
           "Comedy"
         ],
-        "tmdb_rating": 5.417,
+        "tmdb_rating": 5.462,
         "episodes": 8,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "まりかちゃんのこうかんどはぶっこわれている（Dub）（OA）",
       "episodes": 0
@@ -1601,7 +1642,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1642,7 +1683,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1682,7 +1723,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1724,7 +1765,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1764,7 +1805,7 @@
       "start_at": "2026-08-22T16:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1784,7 +1825,7 @@
         "confidence": 0.95,
         "id": "anilist:113417",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "おーばーふろぉ(OA)(Dub)",
       "episodes": 0
@@ -1801,7 +1842,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1838,7 +1879,7 @@
       "start_at": "2026-08-16T10:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1867,7 +1908,7 @@
         ],
         "anilist_year": "2026",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "同じゼミの染谷さんがセクシー女優だった話。(Dub)(OA)",
       "episodes": 0
@@ -1882,7 +1923,7 @@
       "start_at": "2026-08-13T18:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1905,7 +1946,7 @@
         "tmdb_rating": 6.122,
         "episodes": 12,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "みるタイツ",
       "episodes": 0
@@ -1922,7 +1963,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1961,7 +2002,7 @@
       "start_at": "2026-08-08T12:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1992,49 +2033,10 @@
         ],
         "anilist_year": "2018",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "じょしおちっ！～2階から女の子が…降ってきた！？～(OA)(Dub)",
       "episodes": 0
-    },
-    "445": {
-      "name": "Oreimo 2",
-      "romaji": "Orenoimoutoga konnanikawaii wakeganai.",
-      "japanese": "俺の妹がこんなに可愛いわけがない。",
-      "summary": "Kyousuke brings Kirino home from America where she attended a special track & field camp. Surrounded by her friends, Kirino gradually gets her life back to normal. In stark contrast to her friends is Kyousuke, who is unhappy with Kirino's attitude towards him. She has been ignoring him since she came home, as if their relationship had gone back to how it had been a year earlier. But then Kirino does something for Kyousuke...",
-      "rating": "pg",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-08-07T15:00:00.000-07:00",
-      "season": "Season2",
-      "episodes": 0,
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "7006",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/7006/large.jpg",
-        "episodes": 13,
-        "tmdb_type": "tv",
-        "tmdb_id": "56353",
-        "method": "kitsu-fribb",
-        "confidence": 1.0,
-        "id": "tmdb:56353",
-        "imdb_id": "tt1751305",
-        "tvdb_id": "194961",
-        "description": "Oreimo follows the daily life of an ordinary high school boy named Kyousuke Kousaka. Kyousuke’s younger sister Kirino is a pretty fashion model, but also hides a dark secret of being an otaku of adult games. Kyousuke is the only person to whom Kirino reveals her hidden obsession and other issues.",
-        "poster": "https://image.tmdb.org/t/p/w500/efZcn6XAMhz4n5vHVKRPVvvBfJ2.jpg",
-        "background": "https://image.tmdb.org/t/p/original/jfMxNkSh6CP6jWpOS60IzciMHa0.jpg",
-        "releaseInfo": "2010",
-        "genres": [
-          "Animation",
-          "Comedy"
-        ],
-        "tmdb_rating": 7.0,
-        "v": 4,
-        "refresh_after": "2026-12-05"
-      }
     },
     "435": {
       "name": "[Dub] Angel Beats!",
@@ -2048,7 +2050,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2090,7 +2092,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2129,7 +2131,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2170,7 +2172,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2209,7 +2211,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2249,7 +2251,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2288,7 +2290,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2329,7 +2331,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2370,7 +2372,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2409,7 +2411,7 @@
       "start_at": "2026-04-05T09:05:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2429,7 +2431,7 @@
         "confidence": 0.95,
         "id": "anilist:204319",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "大きい女の子は好きですか？(Dub)（OA）",
       "episodes": 0
@@ -2446,7 +2448,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2490,7 +2492,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "Subtitle",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2525,7 +2527,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2565,7 +2567,7 @@
       "start_at": "2025-10-28T18:00:00.000-07:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2590,7 +2592,7 @@
         ],
         "tmdb_rating": 6.686,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "嫌な顔されながらおパンツ見せてもらいたい2",
       "episodes": 0
@@ -2605,7 +2607,7 @@
       "start_at": "2025-10-07T18:00:00.000-07:00",
       "season": "Season1",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2630,7 +2632,7 @@
         ],
         "tmdb_rating": 6.686,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "嫌な顔されながらおパンツ見せてもらいたい",
       "episodes": 0
@@ -2647,7 +2649,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2688,7 +2690,7 @@
       "season": "Season3",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2726,7 +2728,7 @@
       "start_at": "2025-10-05T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2744,7 +2746,7 @@
         "confidence": 0.95,
         "id": "anilist:182531",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "ギルティホール(OA)",
       "episodes": 0
@@ -2761,7 +2763,7 @@
       "season": "Main",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2801,7 +2803,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2841,7 +2843,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2852,7 +2854,7 @@
         "confidence": 0.95,
         "id": "kitsu:44102",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "黒ギャルになったから親友としてみた。(OA)",
       "episodes": 0
@@ -2869,7 +2871,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2906,7 +2908,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2941,7 +2943,7 @@
           "Romance"
         ],
         "anilist_year": "2017",
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "僧侶と交わる色欲の夜に…(OA)",
       "episodes": 0
@@ -2956,7 +2958,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2986,7 +2988,7 @@
         ],
         "anilist_year": "2024",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "悶えてよアダムくん(OA)",
       "episodes": 0
@@ -3001,7 +3003,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3032,7 +3034,7 @@
           "Romance"
         ],
         "anilist_year": "2023",
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "漣蒼士に純潔を捧ぐ(OA)",
       "episodes": 0
@@ -3049,7 +3051,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3096,7 +3098,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3107,7 +3109,7 @@
         "confidence": 0.95,
         "id": "kitsu:42017",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "パパだって、したい(OA)",
       "episodes": 0
@@ -3122,7 +3124,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3140,7 +3142,7 @@
         "genres": [
           "Animation"
         ],
-        "tmdb_rating": 6.857,
+        "tmdb_rating": 6.9,
         "mal_id": "57789",
         "episodes": 8,
         "anilist_id": "173240",
@@ -3154,7 +3156,7 @@
         ],
         "anilist_year": "2024",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "当て馬キャラのくせして、スパダリ王子に寵愛されています。(OA)",
       "episodes": 0
@@ -3171,7 +3173,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3213,7 +3215,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3252,7 +3254,7 @@
       "start_at": "2025-04-30T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3276,7 +3278,7 @@
         "tmdb_rating": 5.167,
         "episodes": 12,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "かくして！マキナさん！(Dub)(OA)",
       "episodes": 0
@@ -3293,7 +3295,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3343,7 +3345,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3367,7 +3369,7 @@
       "start_at": "2025-04-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3401,7 +3403,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3424,7 +3426,7 @@
         "mal_id": "40254",
         "episodes": 8,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "XL上司。(OA)",
       "episodes": 0
@@ -3441,7 +3443,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3481,7 +3483,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3521,7 +3523,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3563,7 +3565,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3602,7 +3604,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3645,7 +3647,7 @@
       "season": "Edited",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3685,7 +3687,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3725,7 +3727,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3765,7 +3767,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3804,7 +3806,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3843,7 +3845,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3880,7 +3882,7 @@
       "start_at": "2026-07-25T18:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3909,7 +3911,7 @@
         ],
         "anilist_year": "2023",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "しーくれっとみっしょん～潜入捜査官は絶対に負けない！～(Dub)(OA)",
       "episodes": 0
@@ -3924,7 +3926,7 @@
       "start_at": "2026-06-02T18:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3949,7 +3951,7 @@
         "mal_id": "61694",
         "episodes": 8,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "アンドロイドは経験人数に入りますか？？(Dub)(OA)",
       "episodes": 0
@@ -3964,7 +3966,7 @@
       "start_at": "2026-03-09T10:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3987,10 +3989,10 @@
           "Drama",
           "Sci-Fi & Fantasy"
         ],
-        "tmdb_rating": 7.3,
+        "tmdb_rating": 7.413,
         "episodes": 11,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "ぬきたし(Dub)",
       "episodes": 0
@@ -4007,7 +4009,7 @@
       "season": "OVA",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4049,7 +4051,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4089,7 +4091,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4125,7 +4127,7 @@
       "start_at": "2026-01-04T08:05:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4157,7 +4159,7 @@
         ],
         "anilist_year": "2026",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "イチゴ哀歌～雑で生イキな妹と割り切れない兄～（OA)(Dub)",
       "episodes": 0
@@ -4172,7 +4174,7 @@
       "start_at": "2026-01-04T08:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4205,7 +4207,7 @@
         ],
         "anilist_year": "2026",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "有栖川煉ってホントは女なんだよね。(OA)(Dub)",
       "episodes": 0
@@ -4222,7 +4224,7 @@
       "season": "Main",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4265,7 +4267,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4304,7 +4306,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4345,7 +4347,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4384,7 +4386,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4423,7 +4425,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4462,7 +4464,7 @@
       "start_at": "2025-10-05T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4495,7 +4497,7 @@
       "start_at": "2025-09-20T18:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -4540,7 +4542,7 @@
       "start_at": "2025-09-13T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4587,7 +4589,7 @@
       "start_at": "2025-07-23T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -4610,7 +4612,7 @@
         "mal_id": "61023",
         "episodes": 8,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "人妻の唇は缶チューハイの味がして(Dub)(OA)",
       "episodes": 0
@@ -4625,7 +4627,7 @@
       "start_at": "2025-07-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -4656,7 +4658,7 @@
         ],
         "anilist_year": "2025",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "デキちゃうまで婚(Dub)(OA)",
       "episodes": 0
@@ -4671,7 +4673,7 @@
       "start_at": "2025-06-21T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4697,7 +4699,7 @@
         "anidb_id": "18288",
         "episodes": 12,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "異世界の湯(OA)(Dub)",
       "episodes": 0
@@ -4712,7 +4714,7 @@
       "start_at": "2025-06-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4735,10 +4737,10 @@
           "Action & Adventure",
           "Mystery"
         ],
-        "tmdb_rating": 6.78,
+        "tmdb_rating": 6.857,
         "episodes": 3,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "[Dub] AD Police Files",
       "episodes": 0
@@ -4753,7 +4755,7 @@
       "start_at": "2025-06-02T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4778,7 +4780,7 @@
         "tmdb_rating": 7.025,
         "episodes": 3,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "[Dub] Bubblegum Crash",
       "episodes": 0
@@ -4795,7 +4797,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4835,7 +4837,7 @@
       "start_at": "2025-05-27T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4848,7 +4850,7 @@
         "id": "tmdb:[55374]",
         "episodes": 1,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "[Dub] Riding Bean",
       "episodes": 0
@@ -4863,7 +4865,7 @@
       "start_at": "2025-04-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4882,7 +4884,7 @@
         "confidence": 0.95,
         "id": "anilist:177678",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "やたらやらしい深見くん(OA)(Dub)",
       "episodes": 0
@@ -4897,7 +4899,7 @@
       "start_at": "2025-03-29T00:00:00.000-07:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4916,7 +4918,7 @@
         "confidence": 0.95,
         "id": "anilist:142136",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "しょうたいむ！２～歌のお姉さんだってしたい(OA)(Dub)",
       "episodes": 0
@@ -4931,7 +4933,7 @@
       "start_at": "2025-03-29T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4942,7 +4944,7 @@
         "confidence": 0.95,
         "id": "kitsu:45606",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "王子の本命は悪役令嬢(OA)(Dub)",
       "episodes": 0
@@ -4957,7 +4959,7 @@
       "start_at": "2025-03-29T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4980,7 +4982,7 @@
         "mal_id": "42517",
         "episodes": 3,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "オオカミさんは食べられたい(OA)(Dub)",
       "episodes": 0
@@ -4995,7 +4997,7 @@
       "start_at": "2025-03-22T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -5015,7 +5017,7 @@
         "confidence": 0.95,
         "id": "anilist:136796",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "森のくまさん、冬眠中。(OA)(Dub)",
       "episodes": 0
@@ -5030,7 +5032,7 @@
       "start_at": "2025-12-04T15:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5072,7 +5074,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5120,7 +5122,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5159,7 +5161,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5196,7 +5198,7 @@
       "start_at": "2025-12-12T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5244,7 +5246,7 @@
       "start_at": "2025-07-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": true,
       "dubbed": false,
       "enrichment": {
@@ -5290,7 +5292,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5322,7 +5324,7 @@
           "Hentai"
         ],
         "anilist_year": "2025",
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "「１分間だけ触れてもいいよ…」シェアハウスの秘密ルール。(OA)",
       "episodes": 0
@@ -5337,7 +5339,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5368,7 +5370,7 @@
         ],
         "anilist_year": "2024",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "大正偽りブラヰダル～身代わり花嫁と軍服の猛愛(OA)",
       "episodes": 0
@@ -5383,7 +5385,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5415,7 +5417,7 @@
           "Romance"
         ],
         "anilist_year": "2024",
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "よあそびぐらしっ！(OA)",
       "episodes": 0
@@ -5430,7 +5432,7 @@
       "start_at": "2026-01-27T10:00:00.000-08:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5441,7 +5443,7 @@
         "episodes": 12,
         "id": "kitsu:49405",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "0歳児スタートダッシュ物語 シーズン2",
       "episodes": 0
@@ -5456,7 +5458,7 @@
       "start_at": "2026-01-21T10:00:00.000-08:00",
       "season": "Season1",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5483,7 +5485,7 @@
         "anidb_id": "18736",
         "episodes": 12,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "0歳児スタートダッシュ物語",
       "episodes": 0
@@ -5500,7 +5502,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5538,7 +5540,7 @@
       "start_at": "2025-05-10T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5549,7 +5551,7 @@
         "confidence": 0.95,
         "id": "kitsu:44016",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "指先から本気の熱情2-恋人は消防士-",
       "episodes": 0
@@ -5564,7 +5566,7 @@
       "start_at": "2025-05-10T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5597,7 +5599,7 @@
           "Slice of Life"
         ],
         "anilist_year": "2022",
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "３秒後、野獣。～合コンで隅にいた彼は肉食でした（OA）",
       "episodes": 0
@@ -5612,7 +5614,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5635,7 +5637,7 @@
         "mal_id": "37320",
         "episodes": 13,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "甘い懲罰～私は看守専用ペット(OA)",
       "episodes": 0
@@ -5650,7 +5652,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5661,7 +5663,7 @@
         "confidence": 0.95,
         "id": "kitsu:43106",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "俺の指で乱れろ。～閉店後二人きりのサロンで…～",
       "episodes": 0
@@ -5676,7 +5678,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5687,7 +5689,7 @@
         "confidence": 0.95,
         "id": "kitsu:42401",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "指先から本気の熱情-幼なじみは消防士-(OA)",
       "episodes": 0
@@ -5702,7 +5704,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5733,7 +5735,7 @@
           "Romance"
         ],
         "anilist_year": "2018",
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "終電後､カプセルホテルで､上司に微熱伝わる夜｡(OA)",
       "episodes": 0
@@ -5748,7 +5750,7 @@
       "start_at": "2025-03-22T00:00:00.000-07:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -5774,7 +5776,7 @@
       "start_at": "2025-03-15T00:00:00.000-07:00",
       "season": "Season1",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -5800,7 +5802,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5823,7 +5825,7 @@
         "mal_id": "35629",
         "episodes": 12,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "スカートの中はケダモノでした。(OA)",
       "episodes": 0
@@ -5838,7 +5840,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5849,7 +5851,7 @@
         "confidence": 0.95,
         "id": "kitsu:13782",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "お見合い相手は教え子、強気な、問題児。(OA)",
       "episodes": 0
@@ -5864,7 +5866,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5887,7 +5889,7 @@
         "mal_id": "36840",
         "episodes": 12,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "25歳の女子高生(OA)",
       "episodes": 0
@@ -5902,7 +5904,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5921,7 +5923,7 @@
         "confidence": 0.95,
         "id": "anilist:123081",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "大人にゃ恋の仕方がわからねぇ！(OA)",
       "episodes": 0
@@ -5936,7 +5938,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5974,7 +5976,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5990,6 +5992,45 @@
       "japanese": "王子の本命は悪役令嬢(OA)",
       "episodes": 0
     },
+    "445": {
+      "name": "Oreimo 2",
+      "romaji": "Orenoimoutoga konnanikawaii wakeganai.",
+      "japanese": "俺の妹がこんなに可愛いわけがない。",
+      "summary": "Kyousuke brings Kirino home from America where she attended a special track & field camp. Surrounded by her friends, Kirino gradually gets her life back to normal. In stark contrast to her friends is Kyousuke, who is unhappy with Kirino's attitude towards him. She has been ignoring him since she came home, as if their relationship had gone back to how it had been a year earlier. But then Kirino does something for Kyousuke...",
+      "rating": "pg",
+      "simulcast": false,
+      "completed": true,
+      "start_at": "2026-08-07T15:00:00.000-07:00",
+      "season": "Season2",
+      "episodes": 0,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-30",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "7006",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/7006/large.jpg",
+        "episodes": 13,
+        "tmdb_type": "tv",
+        "tmdb_id": "56353",
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "tmdb:56353",
+        "imdb_id": "tt1751305",
+        "tvdb_id": "194961",
+        "description": "Oreimo follows the daily life of an ordinary high school boy named Kyousuke Kousaka. Kyousuke’s younger sister Kirino is a pretty fashion model, but also hides a dark secret of being an otaku of adult games. Kyousuke is the only person to whom Kirino reveals her hidden obsession and other issues.",
+        "poster": "https://image.tmdb.org/t/p/w500/efZcn6XAMhz4n5vHVKRPVvvBfJ2.jpg",
+        "background": "https://image.tmdb.org/t/p/original/jfMxNkSh6CP6jWpOS60IzciMHa0.jpg",
+        "releaseInfo": "2010",
+        "genres": [
+          "Animation",
+          "Comedy"
+        ],
+        "tmdb_rating": 7.0,
+        "v": 4,
+        "refresh_after": "2026-12-05"
+      }
+    },
     "470": {
       "name": "Perfect Addiction",
       "romaji": "Pafekuto adikushon",
@@ -6002,7 +6043,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6026,7 +6067,7 @@
       "start_at": "2025-10-03T18:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6059,7 +6100,7 @@
         ],
         "anilist_year": "2007",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "お金がないっ",
       "episodes": 0
@@ -6074,7 +6115,7 @@
       "start_at": "2025-08-16T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6107,7 +6148,7 @@
         ],
         "anilist_year": "2007",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "冬の蝉",
       "episodes": 0
@@ -6122,7 +6163,7 @@
       "start_at": "2025-08-09T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6148,7 +6189,7 @@
         "tmdb_rating": 5.2,
         "episodes": 1,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "この男子、宇宙人と戦えます。",
       "episodes": 0
@@ -6163,7 +6204,7 @@
       "start_at": "2025-08-02T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6176,7 +6217,7 @@
         "confidence": 0.95,
         "id": "kitsu:7257",
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "この男子、人魚ひろいました。",
       "episodes": 0
@@ -6191,7 +6232,7 @@
       "start_at": "2025-07-19T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6216,7 +6257,7 @@
         "tmdb_rating": 5.0,
         "episodes": 4,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "この男子、魔法がお仕事です。",
       "episodes": 0
@@ -6231,7 +6272,7 @@
       "start_at": "2025-07-12T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6255,7 +6296,7 @@
         "tmdb_rating": 5.1,
         "episodes": 1,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "この男子、石化に悩んでます。",
       "episodes": 0
@@ -6270,7 +6311,7 @@
       "start_at": "2025-03-15T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -6292,10 +6333,10 @@
           "Comedy",
           "Sci-Fi & Fantasy"
         ],
-        "tmdb_rating": 6.576,
+        "tmdb_rating": 6.6,
         "episodes": 9,
         "v": 4,
-        "refresh_after": "2026-11-29"
+        "refresh_after": "2026-12-07"
       },
       "japanese": "巨人族の花嫁(OA)(Dub)",
       "episodes": 0
@@ -6310,7 +6351,7 @@
       "start_at": "2025-03-15T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -6360,7 +6401,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6395,7 +6436,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6466,6 +6507,7 @@
       "catalog_id": "oceanveil-home-newest",
       "name": "Newest Addition",
       "ids": [
+        "583",
         "582",
         "567",
         "568",
@@ -6480,8 +6522,8 @@
         "556",
         "566",
         "551",
-        "546",
         "545",
+        "546",
         "543",
         "539",
         "540",
@@ -6490,8 +6532,8 @@
         "529",
         "531",
         "544",
-        "536",
         "538",
+        "536",
         "534",
         "528",
         "542",
@@ -6504,8 +6546,7 @@
         "524",
         "522",
         "507",
-        "505",
-        "503"
+        "505"
       ]
     },
     {
@@ -6712,10 +6753,10 @@
       "catalog_id": "oceanveil-home-completed",
       "name": "Completed",
       "ids": [
-        "545",
         "546",
-        "540",
+        "545",
         "539",
+        "540",
         "527",
         "517",
         "519",
@@ -6732,7 +6773,6 @@
         "485",
         "486",
         "484",
-        "445",
         "435",
         "393",
         "467",
@@ -6865,6 +6905,7 @@
       "catalog_id": "oceanveil-home-genre-5",
       "name": "Young Adult Section",
       "ids": [
+        "583",
         "582",
         "567",
         "568",
@@ -6902,8 +6943,8 @@
         "505",
         "503",
         "498",
-        "501",
         "502",
+        "501",
         "500",
         "497",
         "496",
@@ -6913,8 +6954,7 @@
         "445",
         "483",
         "469",
-        "472",
-        "471"
+        "472"
       ]
     },
     {
