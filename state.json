@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_utc": "2026-12-02T15:08:55+00:00",
+  "updated_utc": "2026-12-03T02:17:49+00:00",
   "titles": {
     "588": {
       "name": "MAGIC OF STELLA",
@@ -14,7 +14,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -53,7 +53,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -94,7 +94,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -133,7 +133,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -172,7 +172,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -211,7 +211,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -237,7 +237,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -263,7 +263,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -304,7 +304,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -345,7 +345,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -383,7 +383,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -422,7 +422,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -463,7 +463,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -503,7 +503,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -542,7 +542,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -581,7 +581,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -622,7 +622,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -661,7 +661,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -700,7 +700,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -740,7 +740,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -780,7 +780,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -820,7 +820,7 @@
       "season": "OVA",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -862,7 +862,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -903,7 +903,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -944,7 +944,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -984,7 +984,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1032,7 +1032,7 @@
       "start_at": "2026-10-04T09:05:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1079,7 +1079,7 @@
       "start_at": "2026-10-04T09:05:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1118,7 +1118,7 @@
       "start_at": "2026-10-04T09:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1168,7 +1168,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1210,7 +1210,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1249,7 +1249,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1290,7 +1290,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1334,7 +1334,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1371,7 +1371,7 @@
       "start_at": "2026-09-18T18:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1419,7 +1419,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1468,7 +1468,7 @@
       "season": "Season3",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1505,7 +1505,7 @@
       "start_at": "2026-09-11T01:05:00.000-07:00",
       "season": "Subtitle",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1552,7 +1552,7 @@
       "start_at": "2026-09-11T01:00:00.000-07:00",
       "season": "Subtitle",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1602,7 +1602,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1640,7 +1640,7 @@
       "start_at": "2026-09-03T10:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1681,7 +1681,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1722,7 +1722,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1762,7 +1762,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1804,7 +1804,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1844,7 +1844,7 @@
       "start_at": "2026-08-22T16:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1881,7 +1881,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1918,7 +1918,7 @@
       "start_at": "2026-08-16T10:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1962,7 +1962,7 @@
       "start_at": "2026-08-13T18:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2002,7 +2002,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2043,7 +2043,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2085,7 +2085,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2124,7 +2124,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2165,7 +2165,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2204,7 +2204,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2244,7 +2244,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2283,7 +2283,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2324,7 +2324,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2365,7 +2365,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2404,7 +2404,7 @@
       "start_at": "2026-04-05T09:05:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2441,7 +2441,7 @@
       "season": "Season3",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2479,7 +2479,7 @@
       "start_at": "2025-10-07T18:00:00.000-07:00",
       "season": "Season1",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2519,7 +2519,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "Subtitle",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2554,7 +2554,7 @@
       "start_at": "2025-10-05T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2587,7 +2587,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2634,7 +2634,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2682,7 +2682,7 @@
       "start_at": "2025-04-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2718,7 +2718,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2757,7 +2757,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2796,7 +2796,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2838,7 +2838,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2880,7 +2880,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2919,7 +2919,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2961,7 +2961,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3000,7 +3000,7 @@
       "start_at": "2025-10-28T18:00:00.000-07:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3042,7 +3042,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3089,7 +3089,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3117,7 +3117,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3154,7 +3154,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3203,7 +3203,7 @@
       "season": "Edited",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3243,7 +3243,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3283,7 +3283,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3322,7 +3322,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3362,7 +3362,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3402,7 +3402,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3442,7 +3442,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3481,7 +3481,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3524,7 +3524,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3566,7 +3566,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3606,7 +3606,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3645,7 +3645,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3684,7 +3684,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3721,7 +3721,7 @@
       "start_at": "2026-08-08T12:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3767,7 +3767,7 @@
       "start_at": "2026-07-25T18:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3811,7 +3811,7 @@
       "start_at": "2026-06-02T18:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3851,7 +3851,7 @@
       "start_at": "2026-03-09T10:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3894,7 +3894,7 @@
       "season": "OVA",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3936,7 +3936,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3976,7 +3976,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4012,7 +4012,7 @@
       "start_at": "2026-01-04T08:05:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4059,7 +4059,7 @@
       "start_at": "2026-01-04T08:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4109,7 +4109,7 @@
       "season": "Main",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4152,7 +4152,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4193,7 +4193,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4232,7 +4232,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4271,7 +4271,7 @@
       "start_at": "2025-10-05T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4304,7 +4304,7 @@
       "start_at": "2025-09-20T18:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -4349,7 +4349,7 @@
       "start_at": "2025-09-13T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4396,7 +4396,7 @@
       "start_at": "2025-07-23T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -4434,7 +4434,7 @@
       "start_at": "2025-07-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -4480,7 +4480,7 @@
       "start_at": "2025-06-21T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4521,7 +4521,7 @@
       "start_at": "2025-06-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4562,7 +4562,7 @@
       "start_at": "2025-06-02T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4604,7 +4604,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4644,7 +4644,7 @@
       "start_at": "2025-05-27T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4672,7 +4672,7 @@
       "start_at": "2025-04-30T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4711,7 +4711,7 @@
       "start_at": "2025-04-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4745,7 +4745,7 @@
       "start_at": "2025-03-29T00:00:00.000-07:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4779,7 +4779,7 @@
       "start_at": "2025-03-29T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4805,7 +4805,7 @@
       "start_at": "2025-03-29T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4843,7 +4843,7 @@
       "start_at": "2025-03-22T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4878,7 +4878,7 @@
       "start_at": "2025-12-04T15:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -4920,7 +4920,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -4968,7 +4968,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5007,7 +5007,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5044,7 +5044,7 @@
       "start_at": "2025-12-12T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5092,7 +5092,7 @@
       "start_at": "2025-07-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": true,
       "dubbed": false,
       "enrichment": {
@@ -5138,7 +5138,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5184,7 +5184,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5231,7 +5231,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5278,7 +5278,7 @@
       "start_at": "2026-01-27T10:00:00.000-08:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5304,7 +5304,7 @@
       "start_at": "2026-01-21T10:00:00.000-08:00",
       "season": "Season1",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5348,7 +5348,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5386,7 +5386,7 @@
       "start_at": "2025-05-10T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5412,7 +5412,7 @@
       "start_at": "2025-05-10T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5460,7 +5460,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5498,7 +5498,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5524,7 +5524,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5550,7 +5550,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5596,7 +5596,7 @@
       "start_at": "2025-03-22T00:00:00.000-07:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -5622,7 +5622,7 @@
       "start_at": "2025-03-15T00:00:00.000-07:00",
       "season": "Season1",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -5648,7 +5648,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5686,7 +5686,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5712,7 +5712,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5758,7 +5758,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5796,7 +5796,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5846,7 +5846,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5884,7 +5884,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5918,7 +5918,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5956,7 +5956,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5984,7 +5984,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6023,7 +6023,7 @@
       "season": "Main",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6063,7 +6063,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6087,7 +6087,7 @@
       "start_at": "2025-10-03T18:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6135,7 +6135,7 @@
       "start_at": "2025-08-16T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6183,7 +6183,7 @@
       "start_at": "2025-08-09T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6224,7 +6224,7 @@
       "start_at": "2025-08-02T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6252,7 +6252,7 @@
       "start_at": "2025-07-19T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6292,7 +6292,7 @@
       "start_at": "2025-07-12T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6331,7 +6331,7 @@
       "start_at": "2025-03-15T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -6371,7 +6371,7 @@
       "start_at": "2025-03-15T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -6421,7 +6421,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6447,7 +6447,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6482,7 +6482,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
