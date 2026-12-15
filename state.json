@@ -1,7 +1,47 @@
 {
   "version": 2,
-  "updated_utc": "2026-12-15T13:59:06+00:00",
+  "updated_utc": "2026-12-15T23:06:43+00:00",
   "titles": {
+    "584": {
+      "name": "World War Blue",
+      "romaji": "Aoisekai no chushinde",
+      "japanese": "蒼い世界の中心で",
+      "summary": "The Segua Kingdom is locked in an age-old war with the Ninteldo Empire for dominance of the land of Consume. Segua now finds itself on the defensive, but an unlikely hero has arisen in the form of a boy who brags about his breakneck speed.",
+      "rating": "age_13_plus",
+      "simulcast": false,
+      "completed": false,
+      "start_at": "2026-12-15T10:00:00.000-08:00",
+      "season": "",
+      "episodes": 0,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "7220",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/7220/large.jpg",
+        "episodes": 3,
+        "tmdb_type": "tv",
+        "tmdb_id": "46227",
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "tmdb:46227",
+        "imdb_id": "tt2391164",
+        "tvdb_id": "263445",
+        "description": "A parody of the console wars, the series tells the story of two nations, the Segua Kingdom and Ninteldo Empire, locked in a struggle for dominance over the land of Consume.",
+        "poster": "https://image.tmdb.org/t/p/w500/knCtPd5fwgq2wAXm3YWqxW8xqLZ.jpg",
+        "background": "https://image.tmdb.org/t/p/original/wXGdkCWBcfOVxov1tBcOh3Bjy94.jpg",
+        "releaseInfo": "2012",
+        "genres": [
+          "Action & Adventure",
+          "Sci-Fi & Fantasy",
+          "Animation"
+        ],
+        "tmdb_rating": 5.0,
+        "refresh_after": "2026-12-22",
+        "v": 4
+      }
+    },
     "597": {
       "name": "Ladies Versus Butlers",
       "romaji": "Redi × bato!",
@@ -924,21 +964,21 @@
         "refresh_after": "2026-12-21"
       }
     },
-    "540": {
-      "name": "[Dub] Magical Witch Punie Chan",
+    "539": {
+      "name": "Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠(Dub)",
+      "japanese": "大魔法峠",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Dubbed",
+      "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
       "last_seen": "2026-12-15",
       "nsfw": false,
-      "dubbed": true,
+      "dubbed": false,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -964,21 +1004,21 @@
         "refresh_after": "2026-12-21"
       }
     },
-    "539": {
-      "name": "Magical Witch Punie Chan",
+    "540": {
+      "name": "[Dub] Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠",
+      "japanese": "大魔法峠(Dub)",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Subtitle",
+      "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
       "last_seen": "2026-12-15",
       "nsfw": false,
-      "dubbed": false,
+      "dubbed": true,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -1964,48 +2004,6 @@
       "last_seen": "2026-12-15",
       "nsfw": false,
       "dubbed": true,
-      "enrichment": {
-        "kitsu_id": "10039",
-        "anilist_id": "21189",
-        "mal_id": "28619",
-        "anidb_id": "10949",
-        "episodes": 11,
-        "tmdb_type": "tv",
-        "tmdb_id": "69891",
-        "method": "offline-db",
-        "confidence": 0.95,
-        "id": "tmdb:69891",
-        "imdb_id": "tt5105422",
-        "tvdb_id": "295894",
-        "description": "The story takes place at a certain middle school where several murder cases take place. Kobayashi, a boy who goes to this school, meets genius detective Akechi, who comes to the school to investigate. Kobayashi takes an interest in Akechi and, in spite of his friend Hashiba's worries, he volunteers to be Akechi's assistant.",
-        "poster": "https://image.tmdb.org/t/p/w500/7L2tSZt6SNwOjqwLn43QeNZ9SBM.jpg",
-        "background": "https://image.tmdb.org/t/p/original/rSDv2x1LRheZd27mDrj94hU3bs1.jpg",
-        "releaseInfo": "2015",
-        "genres": [
-          "Animation",
-          "Mystery",
-          "Crime"
-        ],
-        "tmdb_rating": 6.3,
-        "v": 4,
-        "refresh_after": "2026-12-21"
-      }
-    },
-    "501": {
-      "name": "Rampo Kitan Club",
-      "romaji": "Ranpo Kitan",
-      "japanese": "乱歩奇譚",
-      "summary": "One day, young boy Kobayashi wakes up to find himself in front of a corpse that has been made into an objet d'art.The body belongs to his murdered homeroom teacher. Immediately suspected by the police, Kobayashi is arrested as a suspect. Then, Detective Akechi appears before him. Although the case is solved, Kobayashi soon finds himself drawn into the strange whirlpool of fate surrounding Detective Akechi.",
-      "rating": "age_13_plus",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-08-24T18:00:00.000-07:00",
-      "season": "Subtitle",
-      "episodes": 0,
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-15",
-      "nsfw": false,
-      "dubbed": false,
       "enrichment": {
         "kitsu_id": "10039",
         "anilist_id": "21189",
@@ -6037,6 +6035,48 @@
       "japanese": "オオカミさんは食べられたい(OA)",
       "episodes": 0
     },
+    "501": {
+      "name": "Rampo Kitan Club",
+      "romaji": "Ranpo Kitan",
+      "japanese": "乱歩奇譚",
+      "summary": "One day, young boy Kobayashi wakes up to find himself in front of a corpse that has been made into an objet d'art.The body belongs to his murdered homeroom teacher. Immediately suspected by the police, Kobayashi is arrested as a suspect. Then, Detective Akechi appears before him. Although the case is solved, Kobayashi soon finds himself drawn into the strange whirlpool of fate surrounding Detective Akechi.",
+      "rating": "age_13_plus",
+      "simulcast": false,
+      "completed": true,
+      "start_at": "2026-08-24T18:00:00.000-07:00",
+      "season": "Subtitle",
+      "episodes": 0,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-15",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "10039",
+        "anilist_id": "21189",
+        "mal_id": "28619",
+        "anidb_id": "10949",
+        "episodes": 11,
+        "tmdb_type": "tv",
+        "tmdb_id": "69891",
+        "method": "offline-db",
+        "confidence": 0.95,
+        "id": "tmdb:69891",
+        "imdb_id": "tt5105422",
+        "tvdb_id": "295894",
+        "description": "The story takes place at a certain middle school where several murder cases take place. Kobayashi, a boy who goes to this school, meets genius detective Akechi, who comes to the school to investigate. Kobayashi takes an interest in Akechi and, in spite of his friend Hashiba's worries, he volunteers to be Akechi's assistant.",
+        "poster": "https://image.tmdb.org/t/p/w500/7L2tSZt6SNwOjqwLn43QeNZ9SBM.jpg",
+        "background": "https://image.tmdb.org/t/p/original/rSDv2x1LRheZd27mDrj94hU3bs1.jpg",
+        "releaseInfo": "2015",
+        "genres": [
+          "Animation",
+          "Mystery",
+          "Crime"
+        ],
+        "tmdb_rating": 6.3,
+        "v": 4,
+        "refresh_after": "2026-12-21"
+      }
+    },
     "497": {
       "name": "Battery",
       "romaji": "Batteri",
@@ -6583,6 +6623,7 @@
       "catalog_id": "oceanveil-home-newest",
       "name": "Newest Addition",
       "ids": [
+        "584",
         "597",
         "602",
         "594",
@@ -6614,15 +6655,14 @@
         "529",
         "531",
         "544",
-        "536",
         "538",
+        "536",
         "534",
         "528",
         "542",
         "520",
         "532",
-        "517",
-        "519"
+        "517"
       ]
     },
     {
@@ -6834,8 +6874,8 @@
         "563",
         "546",
         "545",
-        "540",
         "539",
+        "540",
         "527",
         "536",
         "534",
@@ -6851,7 +6891,6 @@
         "503",
         "498",
         "502",
-        "501",
         "435",
         "393",
         "467",
@@ -6982,6 +7021,7 @@
       "catalog_id": "oceanveil-home-genre-5",
       "name": "Young Adult Section",
       "ids": [
+        "584",
         "597",
         "602",
         "594",
@@ -6999,11 +7039,11 @@
         "556",
         "566",
         "551",
-        "546",
         "545",
+        "546",
         "543",
-        "539",
         "540",
+        "539",
         "527",
         "530",
         "529",
@@ -7030,8 +7070,7 @@
         "502",
         "500",
         "497",
-        "496",
-        "485"
+        "496"
       ]
     },
     {
