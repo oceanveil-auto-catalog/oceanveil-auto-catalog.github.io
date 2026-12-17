@@ -1,7 +1,48 @@
 {
   "version": 2,
-  "updated_utc": "2026-12-17T00:08:52+00:00",
+  "updated_utc": "2026-12-17T09:51:14+00:00",
   "titles": {
+    "598": {
+      "name": "Hungry Zombie Francesca",
+      "romaji": "Furanchesuka",
+      "japanese": "フランチェスカ",
+      "summary": "At Cape Tachimachi in Hokkaido, the dead rose from their graves, and at the Sapporo Hitsujigaoka Observation Deck, the Statue of Dr. Clark vanished. The Exorcist, chief of the Public Safety and Ghost Eradication Division (aka the Undead Countermeasures Division) located within the former Hokkaido Government Office building, deduces that a greater-than-usual number of zombies are appearing throughout Hokkaido and that they may be heading for Hakodate. However, the zombies were actually heading for Mount Yotei. The Clark Statue heads for Mount Yotei with Inazo Nitobe, who has risen from the dead. There, he inadvertently awakens Francesca, the strongest and most terrifying zombie of them all.",
+      "rating": "pg",
+      "simulcast": false,
+      "completed": false,
+      "start_at": "2026-12-16T18:00:00.000-08:00",
+      "season": "",
+      "episodes": 0,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "8332",
+        "anilist_id": "20748",
+        "mal_id": "22955",
+        "anidb_id": "10496",
+        "episodes": 24,
+        "tmdb_type": "tv",
+        "tmdb_id": "77234",
+        "method": "offline-db",
+        "confidence": 0.95,
+        "id": "tmdb:77234",
+        "tvdb_id": "279979",
+        "description": "Exorcist works in Hokkaido to exterminate all of the zombies that have been plaguing the land. However, although she can handle the perverted Takuboku Ishikawa, she finds herself at a loss when faced with the revived Shinsengumi. Within the chaos, she finds herself having to borrow the help of undead idol Francesca and her dog Franken.",
+        "poster": "https://image.tmdb.org/t/p/w500/dJcrkA824jhcNHj8EcLmM0kEbz0.jpg",
+        "background": "https://image.tmdb.org/t/p/original/9X0KKlrQhgHy1V0dVJMzKF9sxXJ.jpg",
+        "releaseInfo": "2014",
+        "genres": [
+          "Animation",
+          "Comedy",
+          "Sci-Fi & Fantasy"
+        ],
+        "tmdb_rating": 4.0,
+        "refresh_after": "2026-12-24",
+        "v": 4
+      }
+    },
     "584": {
       "name": "World War Blue",
       "romaji": "Aoisekai no chushinde",
@@ -964,21 +1005,21 @@
         "refresh_after": "2026-12-21"
       }
     },
-    "539": {
-      "name": "Magical Witch Punie Chan",
+    "540": {
+      "name": "[Dub] Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠",
+      "japanese": "大魔法峠(Dub)",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Subtitle",
+      "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
       "last_seen": "2026-12-17",
       "nsfw": false,
-      "dubbed": false,
+      "dubbed": true,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -1004,21 +1045,21 @@
         "refresh_after": "2026-12-21"
       }
     },
-    "540": {
-      "name": "[Dub] Magical Witch Punie Chan",
+    "539": {
+      "name": "Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠(Dub)",
+      "japanese": "大魔法峠",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Dubbed",
+      "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
       "last_seen": "2026-12-17",
       "nsfw": false,
-      "dubbed": true,
+      "dubbed": false,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -6710,6 +6751,7 @@
       "catalog_id": "oceanveil-home-newest",
       "name": "Newest Addition",
       "ids": [
+        "598",
         "584",
         "597",
         "602",
@@ -6719,8 +6761,8 @@
         "588",
         "583",
         "582",
-        "568",
         "567",
+        "568",
         "563",
         "564",
         "561",
@@ -6735,8 +6777,8 @@
         "546",
         "545",
         "543",
-        "540",
         "539",
+        "540",
         "527",
         "530",
         "529",
@@ -6748,8 +6790,7 @@
         "528",
         "542",
         "520",
-        "532",
-        "517"
+        "532"
       ]
     },
     {
@@ -6961,8 +7002,8 @@
         "563",
         "546",
         "545",
-        "539",
         "540",
+        "539",
         "527",
         "536",
         "534",
@@ -7109,6 +7150,7 @@
       "catalog_id": "oceanveil-home-genre-5",
       "name": "Young Adult Section",
       "ids": [
+        "598",
         "584",
         "597",
         "602",
@@ -7118,8 +7160,8 @@
         "588",
         "583",
         "582",
-        "568",
         "567",
+        "568",
         "562",
         "561",
         "570",
@@ -7130,15 +7172,15 @@
         "545",
         "546",
         "543",
-        "540",
         "539",
+        "540",
         "527",
         "530",
         "529",
         "531",
         "544",
-        "538",
         "536",
+        "538",
         "534",
         "528",
         "542",
@@ -7157,8 +7199,7 @@
         "501",
         "502",
         "500",
-        "497",
-        "496"
+        "497"
       ]
     },
     {
