@@ -1,7 +1,87 @@
 {
   "version": 2,
-  "updated_utc": "2026-12-17T22:08:43+00:00",
+  "updated_utc": "2026-12-18T09:37:11+00:00",
   "titles": {
+    "585": {
+      "name": "Jungle De Ikou",
+      "romaji": "Janguru DE ikou!",
+      "japanese": "ジャングルDEいこう!",
+      "summary": "Natsumi Rokudou,a spunky 10-year old girl from Japan receives a statue from her dad who's an archaeologist.  Little does Natsumi know that the statue houses Ongo,a terrible monster bent on world conquest.  In a dream,a strange old man warns Natsumi of Ongo's return,and gives her a necklace that will protect her from peril.",
+      "rating": "age_13_plus",
+      "simulcast": false,
+      "completed": false,
+      "start_at": "2026-12-17T18:00:00.000-08:00",
+      "season": "Subtitle",
+      "episodes": 0,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "2289",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/2289/large.jpg",
+        "episodes": 3,
+        "tmdb_type": "tv",
+        "tmdb_id": "102177",
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "tmdb:102177",
+        "imdb_id": "tt0297994",
+        "tvdb_id": "198501",
+        "description": "Natsumi Rokudou, a spunky 10 year old girl from Japan receives a strange statue from her dad who's an archaeologist. Little does Natsumi know that the statue houses Ongo, a terrible monster bent on world conquest. In a dream, a strange old man named Ahem warns Natsumi of Ongo's return, and gives her a necklace and tells her to do a sexually suggestive dance that will protect her from peril. Once Natsumi awakens, she finds Ongo on her bed...who's not too threatening looking. But now whenever danger rears it's ugly head, Natsumi must swallow her modesty, and do the embarrassing dance to transform into Mii, the large breasted flower spirit of New Guinea's past.",
+        "poster": "https://image.tmdb.org/t/p/w500/4keBPopOGxSbokHDdXrbQwMyduz.jpg",
+        "background": "https://image.tmdb.org/t/p/original/ve823RQ03gL8dD4p2LVqr4m6Zqo.jpg",
+        "releaseInfo": "1997",
+        "genres": [
+          "Animation",
+          "Action & Adventure",
+          "Comedy"
+        ],
+        "tmdb_rating": 6.8,
+        "refresh_after": "2026-12-25",
+        "v": 4
+      }
+    },
+    "586": {
+      "name": "[Dub] Jungle De Ikou",
+      "romaji": "Janguru DE ikou!",
+      "japanese": "ジャングルDEいこう!(Dub)",
+      "summary": "Natsumi Rokudou,a spunky 10-year old girl from Japan receives a statue from her dad who's an archaeologist.  Little does Natsumi know that the statue houses Ongo,a terrible monster bent on world conquest.  In a dream,a strange old man warns Natsumi of Ongo's return,and gives her a necklace that will protect her from peril.",
+      "rating": "age_13_plus",
+      "simulcast": false,
+      "completed": false,
+      "start_at": "2026-12-17T18:00:00.000-08:00",
+      "season": "Dubbed",
+      "episodes": 0,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "nsfw": false,
+      "dubbed": true,
+      "enrichment": {
+        "kitsu_id": "2289",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/2289/large.jpg",
+        "episodes": 3,
+        "tmdb_type": "tv",
+        "tmdb_id": "102177",
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "tmdb:102177",
+        "imdb_id": "tt0297994",
+        "tvdb_id": "198501",
+        "description": "Natsumi Rokudou, a spunky 10 year old girl from Japan receives a strange statue from her dad who's an archaeologist. Little does Natsumi know that the statue houses Ongo, a terrible monster bent on world conquest. In a dream, a strange old man named Ahem warns Natsumi of Ongo's return, and gives her a necklace and tells her to do a sexually suggestive dance that will protect her from peril. Once Natsumi awakens, she finds Ongo on her bed...who's not too threatening looking. But now whenever danger rears it's ugly head, Natsumi must swallow her modesty, and do the embarrassing dance to transform into Mii, the large breasted flower spirit of New Guinea's past.",
+        "poster": "https://image.tmdb.org/t/p/w500/4keBPopOGxSbokHDdXrbQwMyduz.jpg",
+        "background": "https://image.tmdb.org/t/p/original/ve823RQ03gL8dD4p2LVqr4m6Zqo.jpg",
+        "releaseInfo": "1997",
+        "genres": [
+          "Animation",
+          "Action & Adventure",
+          "Comedy"
+        ],
+        "tmdb_rating": 6.8,
+        "refresh_after": "2026-12-25",
+        "v": 4
+      }
+    },
     "598": {
       "name": "Hungry Zombie Francesca",
       "romaji": "Furanchesuka",
@@ -14,7 +94,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -55,7 +135,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -95,7 +175,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -135,7 +215,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -170,7 +250,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -181,8 +261,8 @@
         "episodes": 12,
         "tmdb_type": "tv",
         "tmdb_id": "109444",
-        "method": "offline-db",
-        "confidence": 0.95,
+        "method": "tmdb-title-search",
+        "confidence": 1.0,
         "id": "tmdb:109444",
         "imdb_id": "tt1394293",
         "tvdb_id": "84368",
@@ -193,8 +273,8 @@
           "Animation"
         ],
         "tmdb_rating": 6.5,
-        "refresh_after": "2026-12-17",
-        "v": 4
+        "v": 4,
+        "refresh_after": "2026-12-25"
       }
     },
     "593": {
@@ -209,7 +289,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -250,7 +330,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -291,7 +371,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -330,7 +410,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -371,7 +451,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -410,7 +490,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -449,7 +529,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -476,32 +556,6 @@
         "refresh_after": "2026-12-20"
       }
     },
-    "564": {
-      "name": "[Dub] Ai No Kusabi",
-      "romaji": "Ai no Kusabi",
-      "japanese": "間の楔(Dub)",
-      "summary": "The color of one’s hair determines social class on Amoi, and Iason Mink sits at the top of the pecking order as a \"blondie.\"  He draws unwanted scrutiny when he chooses to take on a \"pet\" with dark hair.  There are no taboos against those in the upper classes staking claim to lower-class, dark-haired, citizens, but the intensity of the  relationship begins to draw dangerous societal concerns.",
-      "rating": "age_16_plus",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-11-21T20:00:00.000-08:00",
-      "season": "Dubbed",
-      "episodes": 0,
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-12-17",
-      "nsfw": false,
-      "dubbed": true,
-      "enrichment": {
-        "kitsu_id": "649",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/649/large.jpg",
-        "episodes": 2,
-        "method": "kitsu-fribb",
-        "confidence": 1.0,
-        "id": "kitsu:649",
-        "v": 4,
-        "refresh_after": "2026-12-23"
-      }
-    },
     "563": {
       "name": "Ai No Kusabi",
       "romaji": "Ai no Kusabi",
@@ -514,9 +568,35 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "649",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/649/large.jpg",
+        "episodes": 2,
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "kitsu:649",
+        "v": 4,
+        "refresh_after": "2026-12-23"
+      }
+    },
+    "564": {
+      "name": "[Dub] Ai No Kusabi",
+      "romaji": "Ai no Kusabi",
+      "japanese": "間の楔(Dub)",
+      "summary": "The color of one’s hair determines social class on Amoi, and Iason Mink sits at the top of the pecking order as a \"blondie.\"  He draws unwanted scrutiny when he chooses to take on a \"pet\" with dark hair.  There are no taboos against those in the upper classes staking claim to lower-class, dark-haired, citizens, but the intensity of the  relationship begins to draw dangerous societal concerns.",
+      "rating": "age_16_plus",
+      "simulcast": false,
+      "completed": true,
+      "start_at": "2026-11-21T20:00:00.000-08:00",
+      "season": "Dubbed",
+      "episodes": 0,
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-12-18",
+      "nsfw": false,
+      "dubbed": true,
       "enrichment": {
         "kitsu_id": "649",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/649/large.jpg",
@@ -540,7 +620,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -581,7 +661,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -622,7 +702,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -660,7 +740,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -699,7 +779,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -740,7 +820,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -780,7 +860,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -819,7 +899,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -858,7 +938,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -882,9 +962,9 @@
           "Animation",
           "Drama"
         ],
-        "tmdb_rating": 6.497,
+        "tmdb_rating": 6.505,
         "v": 4,
-        "refresh_after": "2026-12-17"
+        "refresh_after": "2026-12-25"
       }
     },
     "546": {
@@ -899,7 +979,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -938,7 +1018,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -977,7 +1057,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1005,21 +1085,21 @@
         "refresh_after": "2026-12-21"
       }
     },
-    "540": {
-      "name": "[Dub] Magical Witch Punie Chan",
+    "539": {
+      "name": "Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠(Dub)",
+      "japanese": "大魔法峠",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Dubbed",
+      "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
-      "dubbed": true,
+      "dubbed": false,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -1045,21 +1125,21 @@
         "refresh_after": "2026-12-21"
       }
     },
-    "539": {
-      "name": "Magical Witch Punie Chan",
+    "540": {
+      "name": "[Dub] Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠",
+      "japanese": "大魔法峠(Dub)",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Subtitle",
+      "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
-      "dubbed": false,
+      "dubbed": true,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -1097,7 +1177,7 @@
       "season": "OVA",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1139,7 +1219,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1180,7 +1260,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1221,7 +1301,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1261,7 +1341,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1300,45 +1380,6 @@
         "refresh_after": "2026-12-21"
       }
     },
-    "538": {
-      "name": "My Girlfriend's Friend",
-      "romaji": "Kanojo no tomodachi",
-      "summary": "My first cute girlfriend ever. But her friend who's curvier than my girlfriend started seducing me… What would you do if your girlfriend's friend made a move on you like this? A captivating tale of forbidden love by Jura, the overwhelmingly popular manga artist on Young Magazine Web, now adapted into a TV anime.",
-      "rating": "age_16_plus",
-      "simulcast": true,
-      "completed": false,
-      "start_at": "2026-10-04T09:05:00.000-07:00",
-      "season": "Subtitle",
-      "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "background": "https://image.tmdb.org/t/p/original/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-        "confidence": 1.0,
-        "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?",
-        "genres": [
-          "Animation",
-          "Drama"
-        ],
-        "id": "tmdb:336654",
-        "imdb_id": "tt43650454",
-        "kitsu_id": "50752",
-        "kitsu_poster": "https://media.kitsu.app/anime/50752/poster_image/large-fc121e575ea0dbfd069f0100e4e180f9.jpeg",
-        "method": "kitsu-fribb",
-        "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
-        "releaseInfo": "2026",
-        "tmdb_id": "336654",
-        "tmdb_rating": 6.7,
-        "tmdb_type": "tv",
-        "tvdb_id": "477658",
-        "episodes": 12,
-        "v": 4,
-        "refresh_after": "2026-12-22"
-      },
-      "japanese": "彼女の友達（OA)",
-      "episodes": 0
-    },
     "536": {
       "name": "[Dub]The Lonely Snow Widow and the Cursed Ring",
       "romaji": "Hitozukiai ga nigate na miboujin no yukionna-san to noroi no yubiwa",
@@ -1349,7 +1390,7 @@
       "start_at": "2026-10-04T09:05:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1387,6 +1428,45 @@
       "japanese": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪(Dub)（OA)",
       "episodes": 0
     },
+    "538": {
+      "name": "My Girlfriend's Friend",
+      "romaji": "Kanojo no tomodachi",
+      "summary": "My first cute girlfriend ever. But her friend who's curvier than my girlfriend started seducing me… What would you do if your girlfriend's friend made a move on you like this? A captivating tale of forbidden love by Jura, the overwhelmingly popular manga artist on Young Magazine Web, now adapted into a TV anime.",
+      "rating": "age_16_plus",
+      "simulcast": true,
+      "completed": false,
+      "start_at": "2026-10-04T09:05:00.000-07:00",
+      "season": "Subtitle",
+      "first_seen": "2026-10-13",
+      "last_seen": "2026-12-18",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "background": "https://image.tmdb.org/t/p/original/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
+        "confidence": 1.0,
+        "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?",
+        "genres": [
+          "Animation",
+          "Drama"
+        ],
+        "id": "tmdb:336654",
+        "imdb_id": "tt43650454",
+        "kitsu_id": "50752",
+        "kitsu_poster": "https://media.kitsu.app/anime/50752/poster_image/large-fc121e575ea0dbfd069f0100e4e180f9.jpeg",
+        "method": "kitsu-fribb",
+        "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
+        "releaseInfo": "2026",
+        "tmdb_id": "336654",
+        "tmdb_rating": 6.7,
+        "tmdb_type": "tv",
+        "tvdb_id": "477658",
+        "episodes": 12,
+        "v": 4,
+        "refresh_after": "2026-12-22"
+      },
+      "japanese": "彼女の友達（OA)",
+      "episodes": 0
+    },
     "534": {
       "name": "[Dub]Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls!",
       "romaji": "Mausukasoru de genjitsu wo sousadekiruyouninattanode, onnanoko wo ippai kurikku shimasu",
@@ -1397,7 +1477,7 @@
       "start_at": "2026-10-04T09:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1447,7 +1527,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1489,7 +1569,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1528,7 +1608,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1569,7 +1649,7 @@
       "season": "Main",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1613,7 +1693,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1650,7 +1730,7 @@
       "start_at": "2026-09-18T18:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1698,7 +1778,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1747,7 +1827,7 @@
       "season": "Season3",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1784,7 +1864,7 @@
       "start_at": "2026-09-11T01:05:00.000-07:00",
       "season": "Subtitle",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1832,7 +1912,7 @@
       "start_at": "2026-09-11T01:00:00.000-07:00",
       "season": "Subtitle",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1882,7 +1962,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -1920,7 +2000,7 @@
       "start_at": "2026-09-03T10:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -1949,47 +2029,6 @@
       "japanese": "まりかちゃんのこうかんどはぶっこわれている（Dub）（OA）",
       "episodes": 0
     },
-    "503": {
-      "name": "Typhoon Noruda",
-      "romaji": "Taifu no Noruda",
-      "japanese": "台風のノルダ",
-      "summary": "It was back when I couldn't be honest about anything. The tale of one night with a mysterious girl who taught us what was really important. The setting is a small middle school on a remote island. Azuma has been playing baseball since early boyhood, but suddenly quits. When Azuma won’t give a reason, his best friend, Saijo, can’t hide his irritation. The two of them gradually grow apart. In the middle of all this, the students are confined to the school when the typhoon of a lifetime hits. After the power goes out, a gust of wind breaks windows, exposing the school to nature’s fury. Meanwhile, Azuma encounters a mysterious girl who falls unconscious after being struck by lightning. The girl’s name is Noruda. She claims that at dawn, Earth will be swallowed up by a pillar connecting “the earth vortex” to “the sky vortex” and then reassembled. Azuma is disturbed by Noruda’s preposterous story, but is also drawn to her mysterious aura, and resolves to help her. Azuma tells Saijo about Noruda and asks for his help. But Saijo thought Azuma was finally about to have a confidential talk about baseball, so he won’t so much as listen to his former best friend. Azuma struggles to do whatever he can alone, but is helpless when Noruda is swept up by a powerful force. He hurries after her, but Saijo stops him. Azuma couldn’t be open with Saijo and Saijo couldn’t have faith in Azuma, but the two have it out at last. Afterwards, they team up, making a mad dash to save Noruda (and save the world).",
-      "rating": "pg",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-09-01T12:00:00.000-07:00",
-      "season": "",
-      "episodes": 0,
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "10869",
-        "anilist_id": "21140",
-        "mal_id": "30585",
-        "anidb_id": "11186",
-        "episodes": 1,
-        "tmdb_type": "movie",
-        "tmdb_id": "358632",
-        "method": "tmdb-title-search",
-        "confidence": 1.0,
-        "id": "tmdb:358632",
-        "v": 4,
-        "imdb_id": "tt4663760",
-        "tvdb_id": "",
-        "description": "As an unexpected typhoon bears down on a small tropical island, a group of students trapped at school find themselves forced to put aside their personal issues and work together. Not only to save themselves, but possibly the lives of everyone on the planet!",
-        "poster": "https://image.tmdb.org/t/p/w500/15z0JrLFFAP39V7WYiOHeZktkPL.jpg",
-        "background": "https://image.tmdb.org/t/p/original/sklu2fCBFqQpnNjNofmCq70EEiP.jpg",
-        "releaseInfo": "2015",
-        "genres": [
-          "Science Fiction",
-          "Animation"
-        ],
-        "tmdb_rating": 6.6,
-        "refresh_after": "2026-12-21"
-      }
-    },
     "498": {
       "name": "[Dub] C",
       "romaji": "C",
@@ -2002,7 +2041,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2042,7 +2081,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2084,7 +2123,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2126,7 +2165,7 @@
       "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2165,7 +2204,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2206,7 +2245,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2245,7 +2284,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2285,7 +2324,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2324,7 +2363,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2365,7 +2404,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2406,7 +2445,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2445,7 +2484,7 @@
       "start_at": "2026-08-22T16:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2480,7 +2519,7 @@
       "start_at": "2026-08-13T18:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2518,7 +2557,7 @@
       "start_at": "2026-04-05T09:05:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -2553,7 +2592,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "Subtitle",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2588,7 +2627,7 @@
       "start_at": "2025-10-05T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2621,7 +2660,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2661,7 +2700,7 @@
       "start_at": "2025-10-07T18:00:00.000-07:00",
       "season": "Season1",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2701,7 +2740,7 @@
       "start_at": "2025-09-20T18:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -2746,7 +2785,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2774,7 +2813,7 @@
       "season": "Season3",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2812,7 +2851,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2852,7 +2891,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2896,7 +2935,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2922,7 +2961,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -2962,7 +3001,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3003,7 +3042,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3037,7 +3076,7 @@
       "season": "Edited",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3075,7 +3114,7 @@
       "start_at": "2025-12-04T15:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3115,7 +3154,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3163,7 +3202,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3209,7 +3248,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3233,7 +3272,7 @@
       "start_at": "2026-08-08T12:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3281,7 +3320,7 @@
       "season": "Season1",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3321,7 +3360,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3349,7 +3388,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3389,7 +3428,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3429,7 +3468,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3471,7 +3510,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3510,7 +3549,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3553,7 +3592,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3593,7 +3632,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3633,7 +3672,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3672,7 +3711,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3711,7 +3750,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -3748,7 +3787,7 @@
       "start_at": "2026-08-16T10:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3792,7 +3831,7 @@
       "start_at": "2026-07-25T18:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3836,7 +3875,7 @@
       "start_at": "2026-06-02T18:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3876,7 +3915,7 @@
       "start_at": "2026-03-09T10:00:00.000-07:00",
       "season": "Dubbed",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3919,7 +3958,7 @@
       "season": "OVA",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -3961,7 +4000,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4001,7 +4040,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4037,7 +4076,7 @@
       "start_at": "2026-01-04T08:05:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4084,7 +4123,7 @@
       "start_at": "2026-01-04T08:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4134,7 +4173,7 @@
       "season": "Main",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4177,7 +4216,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4216,7 +4255,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4257,7 +4296,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4296,7 +4335,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4335,7 +4374,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4374,7 +4413,7 @@
       "start_at": "2025-10-05T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4407,7 +4446,7 @@
       "start_at": "2025-09-13T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4454,7 +4493,7 @@
       "start_at": "2025-07-23T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -4492,7 +4531,7 @@
       "start_at": "2025-07-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": true,
       "dubbed": true,
       "enrichment": {
@@ -4538,7 +4577,7 @@
       "start_at": "2025-06-21T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4579,7 +4618,7 @@
       "start_at": "2025-06-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4620,7 +4659,7 @@
       "start_at": "2025-06-02T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4662,7 +4701,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4702,7 +4741,7 @@
       "start_at": "2025-05-27T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4730,7 +4769,7 @@
       "start_at": "2025-04-30T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4769,7 +4808,7 @@
       "start_at": "2025-04-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4803,7 +4842,7 @@
       "start_at": "2025-03-29T00:00:00.000-07:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4837,7 +4876,7 @@
       "start_at": "2025-03-29T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4863,7 +4902,7 @@
       "start_at": "2025-03-29T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4901,7 +4940,7 @@
       "start_at": "2025-03-22T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -4938,7 +4977,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -4988,7 +5027,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5034,7 +5073,7 @@
       "start_at": "2025-10-28T18:00:00.000-07:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5076,7 +5115,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5115,7 +5154,7 @@
       "season": "Season2",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5156,7 +5195,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5193,7 +5232,7 @@
       "start_at": "2025-12-12T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5241,7 +5280,7 @@
       "start_at": "2025-07-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": true,
       "dubbed": false,
       "enrichment": {
@@ -5287,7 +5326,7 @@
       "start_at": "2025-04-06T09:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5321,7 +5360,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5368,7 +5407,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5414,7 +5453,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5461,7 +5500,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5508,7 +5547,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5555,7 +5594,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5592,7 +5631,7 @@
       "start_at": "2026-01-27T10:00:00.000-08:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5618,7 +5657,7 @@
       "start_at": "2026-01-21T10:00:00.000-08:00",
       "season": "Season1",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5662,7 +5701,7 @@
       "season": "",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5700,7 +5739,7 @@
       "start_at": "2025-05-10T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5726,7 +5765,7 @@
       "start_at": "2025-05-10T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5774,7 +5813,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5812,7 +5851,7 @@
       "start_at": "2025-05-03T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5838,7 +5877,7 @@
       "start_at": "2025-03-22T00:00:00.000-07:00",
       "season": "Season2",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -5864,7 +5903,7 @@
       "start_at": "2025-03-15T00:00:00.000-07:00",
       "season": "Season1",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -5890,7 +5929,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5928,7 +5967,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -5954,7 +5993,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6000,7 +6039,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6050,7 +6089,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6088,7 +6127,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6122,7 +6161,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6160,7 +6199,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6176,6 +6215,47 @@
       "japanese": "王子の本命は悪役令嬢(OA)",
       "episodes": 0
     },
+    "503": {
+      "name": "Typhoon Noruda",
+      "romaji": "Taifu no Noruda",
+      "japanese": "台風のノルダ",
+      "summary": "It was back when I couldn't be honest about anything. The tale of one night with a mysterious girl who taught us what was really important. The setting is a small middle school on a remote island. Azuma has been playing baseball since early boyhood, but suddenly quits. When Azuma won’t give a reason, his best friend, Saijo, can’t hide his irritation. The two of them gradually grow apart. In the middle of all this, the students are confined to the school when the typhoon of a lifetime hits. After the power goes out, a gust of wind breaks windows, exposing the school to nature’s fury. Meanwhile, Azuma encounters a mysterious girl who falls unconscious after being struck by lightning. The girl’s name is Noruda. She claims that at dawn, Earth will be swallowed up by a pillar connecting “the earth vortex” to “the sky vortex” and then reassembled. Azuma is disturbed by Noruda’s preposterous story, but is also drawn to her mysterious aura, and resolves to help her. Azuma tells Saijo about Noruda and asks for his help. But Saijo thought Azuma was finally about to have a confidential talk about baseball, so he won’t so much as listen to his former best friend. Azuma struggles to do whatever he can alone, but is helpless when Noruda is swept up by a powerful force. He hurries after her, but Saijo stops him. Azuma couldn’t be open with Saijo and Saijo couldn’t have faith in Azuma, but the two have it out at last. Afterwards, they team up, making a mad dash to save Noruda (and save the world).",
+      "rating": "pg",
+      "simulcast": false,
+      "completed": true,
+      "start_at": "2026-09-01T12:00:00.000-07:00",
+      "season": "",
+      "episodes": 0,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-18",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "10869",
+        "anilist_id": "21140",
+        "mal_id": "30585",
+        "anidb_id": "11186",
+        "episodes": 1,
+        "tmdb_type": "movie",
+        "tmdb_id": "358632",
+        "method": "tmdb-title-search",
+        "confidence": 1.0,
+        "id": "tmdb:358632",
+        "v": 4,
+        "imdb_id": "tt4663760",
+        "tvdb_id": "",
+        "description": "As an unexpected typhoon bears down on a small tropical island, a group of students trapped at school find themselves forced to put aside their personal issues and work together. Not only to save themselves, but possibly the lives of everyone on the planet!",
+        "poster": "https://image.tmdb.org/t/p/w500/15z0JrLFFAP39V7WYiOHeZktkPL.jpg",
+        "background": "https://image.tmdb.org/t/p/original/sklu2fCBFqQpnNjNofmCq70EEiP.jpg",
+        "releaseInfo": "2015",
+        "genres": [
+          "Science Fiction",
+          "Animation"
+        ],
+        "tmdb_rating": 6.6,
+        "refresh_after": "2026-12-21"
+      }
+    },
     "501": {
       "name": "Rampo Kitan Club",
       "romaji": "Ranpo Kitan",
@@ -6188,7 +6268,7 @@
       "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6218,45 +6298,6 @@
         "refresh_after": "2026-12-21"
       }
     },
-    "497": {
-      "name": "Battery",
-      "romaji": "Batteri",
-      "japanese": "バッテリー",
-      "summary": "Takumi Harada is a teenager pitcher with an exceptional talent in baseball. After moving to the town of Nitta in the mountains for middle school, Takumi meets Go Nagakura, a catcher who can intercept even his most powerful pitches. The two boys join Nitta East Middle School's baseball team, but are caught up in friction among their teammates and find themselves at the mercy of their teacher's adult problems. Occasionally clashing with each other, the pitcher and catcher duo grow together as a 'battery'.",
-      "rating": "pg",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-08-19T12:00:00.000-07:00",
-      "season": "",
-      "episodes": 0,
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "11938",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/11938/large.jpg",
-        "episodes": 11,
-        "tmdb_type": "tv",
-        "tmdb_id": "65957",
-        "method": "kitsu-fribb",
-        "confidence": 1.0,
-        "id": "tmdb:65957",
-        "imdb_id": "tt5878200",
-        "tvdb_id": "309209",
-        "description": "Takumi Harada is an extremely gifted baseball pitcher. Upon entering junior high school, Takumi moves to a town situated in the mountains due to his father's job transfer. There, he meets a new classmate Go Nagakura, a catcher who is able to get Takumi's most powerful pitches. Takumi and Go both join the school's baseball team where they develop a firm friendship and grow as individuals through their battery.",
-        "poster": "https://image.tmdb.org/t/p/w500/ugCejM0oYBHjp4ldn50W4TYoPBH.jpg",
-        "background": "https://image.tmdb.org/t/p/original/1UOuo00UAppeWOQ7Ycj8elDDjhG.jpg",
-        "releaseInfo": "2016",
-        "genres": [
-          "Animation",
-          "Drama"
-        ],
-        "tmdb_rating": 6.9,
-        "v": 4,
-        "refresh_after": "2026-12-21"
-      }
-    },
     "481": {
       "name": "DRAMAtical Murder",
       "romaji": "Doramatikaru mada",
@@ -6269,7 +6310,7 @@
       "season": "Main",
       "episodes": 0,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6307,7 +6348,7 @@
       "start_at": "2025-10-03T18:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6355,7 +6396,7 @@
       "start_at": "2025-08-16T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6403,7 +6444,7 @@
       "start_at": "2025-08-09T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6444,7 +6485,7 @@
       "start_at": "2025-08-02T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6472,7 +6513,7 @@
       "start_at": "2025-07-19T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6512,7 +6553,7 @@
       "start_at": "2025-07-12T12:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6551,7 +6592,7 @@
       "start_at": "2025-03-15T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -6591,7 +6632,7 @@
       "start_at": "2025-03-15T00:00:00.000-07:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": true,
       "enrichment": {
@@ -6641,7 +6682,7 @@
       "start_at": "2025-02-11T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6667,7 +6708,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6702,7 +6743,7 @@
       "start_at": "2024-11-20T00:00:00.000-08:00",
       "season": "",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "nsfw": false,
       "dubbed": false,
       "enrichment": {
@@ -6737,7 +6778,7 @@
         ],
         "anilist_year": "2021",
         "v": 4,
-        "refresh_after": "2026-12-17"
+        "refresh_after": "2026-12-25"
       },
       "japanese": "魔王イブロギアに身を捧げよ(OA)",
       "episodes": 0
@@ -6774,6 +6815,8 @@
       "catalog_id": "oceanveil-home-newest",
       "name": "Newest Addition",
       "ids": [
+        "585",
+        "586",
         "598",
         "584",
         "597",
@@ -6786,8 +6829,8 @@
         "582",
         "567",
         "568",
-        "563",
         "564",
+        "563",
         "561",
         "562",
         "547",
@@ -6800,20 +6843,18 @@
         "546",
         "545",
         "543",
-        "539",
         "540",
+        "539",
         "527",
         "530",
         "529",
         "531",
         "544",
-        "538",
         "536",
+        "538",
         "534",
         "528",
-        "542",
-        "520",
-        "532"
+        "542"
       ]
     },
     {
@@ -7021,12 +7062,12 @@
       "name": "Completed",
       "ids": [
         "594",
-        "564",
         "563",
+        "564",
         "546",
         "545",
-        "540",
         "539",
+        "540",
         "527",
         "536",
         "534",
@@ -7039,7 +7080,6 @@
         "522",
         "507",
         "505",
-        "503",
         "498",
         "502",
         "435",
@@ -7174,6 +7214,8 @@
       "catalog_id": "oceanveil-home-genre-5",
       "name": "Young Adult Section",
       "ids": [
+        "586",
+        "585",
         "598",
         "584",
         "597",
@@ -7193,8 +7235,8 @@
         "556",
         "566",
         "551",
-        "545",
         "546",
+        "545",
         "543",
         "539",
         "540",
@@ -7221,9 +7263,7 @@
         "503",
         "498",
         "501",
-        "502",
-        "500",
-        "497"
+        "502"
       ]
     },
     {
