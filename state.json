@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_utc": "2026-12-24T10:25:43+00:00",
+  "updated_utc": "2026-12-24T22:59:21+00:00",
   "titles": {
     "591": {
       "name": "Holy Knight",
@@ -815,7 +815,7 @@
         "confidence": 1.0,
         "id": "kitsu:649",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       }
     },
     "561": {
@@ -2279,7 +2279,7 @@
         ],
         "anilist_year": "2026",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       },
       "japanese": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす（OA)",
       "episodes": 0
@@ -2669,7 +2669,7 @@
         "confidence": 0.95,
         "id": "anilist:113417",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       },
       "japanese": "おーばーふろぉ(OA)",
       "episodes": 0
@@ -3301,7 +3301,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/dsaYRfBviInhrulwtHOyg1KB4ct.jpg",
         "releaseInfo": "2022",
         "tmdb_id": "207840",
-        "tmdb_rating": 6.893,
+        "tmdb_rating": 6.9,
         "tmdb_type": "tv",
         "tvdb_id": "423395",
         "mal_id": "52717",
@@ -3317,7 +3317,7 @@
         ],
         "anilist_year": "2022",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       }
     },
     "462": {
@@ -4055,7 +4055,7 @@
         ],
         "anilist_year": "2023",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       },
       "japanese": "しーくれっとみっしょん～潜入捜査官は絶対に負けない！～(Dub)(OA)",
       "episodes": 0
@@ -4587,7 +4587,7 @@
         "confidence": 0.95,
         "id": "anilist:182531",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       },
       "japanese": "ギルティホール(OA)(Dub)",
       "episodes": 0
@@ -4632,7 +4632,7 @@
         ],
         "anilist_year": "2024",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       },
       "japanese": "悶えてよアダムくん(Dub)(OA)",
       "episodes": 0
@@ -4665,7 +4665,7 @@
         "genres": [
           "Animation"
         ],
-        "tmdb_rating": 6.9,
+        "tmdb_rating": 6.875,
         "mal_id": "57789",
         "episodes": 8,
         "anilist_id": "173240",
@@ -4679,7 +4679,7 @@
         ],
         "anilist_year": "2024",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       },
       "japanese": "当て馬キャラのくせして、スパダリ王子に寵愛されています。(Dub)(OA)",
       "episodes": 0
@@ -5456,7 +5456,7 @@
         ],
         "anilist_year": "2026",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       },
       "japanese": "有栖川煉ってホントは女なんだよね。(OA)",
       "episodes": 0
@@ -5502,7 +5502,7 @@
         ],
         "anilist_year": "2025",
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       },
       "japanese": "デキちゃうまで婚(OA)",
       "episodes": 0
@@ -6333,7 +6333,7 @@
         "mal_id": "42517",
         "episodes": 3,
         "v": 4,
-        "refresh_after": "2026-12-23"
+        "refresh_after": "2026-12-31"
       },
       "japanese": "オオカミさんは食べられたい(OA)",
       "episodes": 0
