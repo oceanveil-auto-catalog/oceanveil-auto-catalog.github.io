@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_utc": "2026-12-25T10:34:06+00:00",
+  "updated_utc": "2026-12-25T22:58:55+00:00",
   "titles": {
     "591": {
       "name": "Holy Knight",
@@ -907,7 +907,7 @@
       "summary": "Coming back to college as a sophomore, U-yun meets Jin-hyeong, a TA with a mysterious charm. After U-yun blurts out a sudden confession, the two unexpectedly end up living together in a studio apartment. A week into living together, U-yun goes in for a deep, passionate kiss, but Jin-hyeong asks him to wait, revealing he has a very specific \"fantasy\" about physical intimacy. Just what kind of fantasy is he talking about!? Will they be able to push past all their wild fantasies and delusions to successfully survive their first night together? \"I just want to know you better.\"",
       "rating": "age_16_plus",
       "simulcast": false,
-      "completed": false,
+      "completed": true,
       "start_at": "2026-11-13T10:00:00.000-08:00",
       "season": "",
       "episodes": 0,
@@ -7212,6 +7212,7 @@
         "594",
         "564",
         "563",
+        "547",
         "546",
         "545",
         "540",
