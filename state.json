@@ -1,7 +1,48 @@
 {
   "version": 2,
-  "updated_utc": "2026-12-29T10:59:07+00:00",
+  "updated_utc": "2026-12-29T23:42:34+00:00",
   "titles": {
+    "608": {
+      "name": "Munto",
+      "romaji": "MUNTO TV shirizu sora wo miageru shoujo no hitomi ni utsuru sekai",
+      "japanese": "MUNTO TVシリーズ　空を見上げる少女の瞳に映る世界",
+      "summary": "Yumemi, a middle school girl, had been troubled by something since she was a child: a floating island in the sky that only she could see. To avoid seeing that island, Yumemi eventually stops looking up at the sky altogether. One day, a boy with red hair called Munto suddenly appears before her. He claims to have come from the Magical Kingdom in the heavenly lands —the world of the floating island Yumemi had been seeing. The countries of the Heavenly Realm were on the brink of disappearing. Munto, the king of the Magical Kingdom, places his last hope in Yumemi—the one who holds the key to everything—and presses her for help. Will the two of them be able to save the world from this crisis? Two destinies, intertwined across vast stretches of time and space, are now set in motion!",
+      "rating": "pg",
+      "simulcast": false,
+      "completed": false,
+      "start_at": "2026-12-29T15:00:00.000-08:00",
+      "season": "",
+      "episodes": 0,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "4251",
+        "anilist_id": "5702",
+        "mal_id": "5702",
+        "anidb_id": "6263",
+        "episodes": 9,
+        "tmdb_type": "tv",
+        "tmdb_id": "109291",
+        "method": "offline-db",
+        "confidence": 0.95,
+        "id": "tmdb:109291",
+        "imdb_id": "tt1356888",
+        "tvdb_id": "84932",
+        "description": "To save both the Magical Kingdom and the Heavens and restore the flow of akuto, the flow of energy of everything, the Magical King Munto must follow a vision and find the girl Yumemi in the normal world. Yumemi herself is just a normal girl except that she is the only one who can see the islands of the Heavens floating above. When Munto appears before her she starts thinking about hers and others responsibility to the world.",
+        "poster": "https://image.tmdb.org/t/p/w500/a2FNRah1oMqatgkg7DopQLQHmrk.jpg",
+        "background": "https://image.tmdb.org/t/p/original/xlxuAl9WpYTldkUJsdir3wJNig.jpg",
+        "releaseInfo": "2009",
+        "genres": [
+          "Animation",
+          "Sci-Fi & Fantasy"
+        ],
+        "tmdb_rating": 7.0,
+        "refresh_after": "2027-01-05",
+        "v": 4
+      }
+    },
     "595": {
       "name": "Persona4 the Golden ANIMATION",
       "romaji": "Perusona4 za - goruden",
@@ -283,46 +324,6 @@
         "refresh_after": "2026-12-30"
       }
     },
-    "585": {
-      "name": "Jungle De Ikou",
-      "romaji": "Janguru DE ikou!",
-      "japanese": "ジャングルDEいこう!",
-      "summary": "Natsumi Rokudou,a spunky 10-year old girl from Japan receives a statue from her dad who's an archaeologist.  Little does Natsumi know that the statue houses Ongo,a terrible monster bent on world conquest.  In a dream,a strange old man warns Natsumi of Ongo's return,and gives her a necklace that will protect her from peril.",
-      "rating": "age_13_plus",
-      "simulcast": false,
-      "completed": false,
-      "start_at": "2026-12-17T18:00:00.000-08:00",
-      "season": "Subtitle",
-      "episodes": 0,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-29",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "2289",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/2289/large.jpg",
-        "episodes": 3,
-        "tmdb_type": "tv",
-        "tmdb_id": "102177",
-        "method": "kitsu-fribb",
-        "confidence": 1.0,
-        "id": "tmdb:102177",
-        "imdb_id": "tt0297994",
-        "tvdb_id": "198501",
-        "description": "Natsumi Rokudou, a spunky 10 year old girl from Japan receives a strange statue from her dad who's an archaeologist. Little does Natsumi know that the statue houses Ongo, a terrible monster bent on world conquest. In a dream, a strange old man named Ahem warns Natsumi of Ongo's return, and gives her a necklace and tells her to do a sexually suggestive dance that will protect her from peril. Once Natsumi awakens, she finds Ongo on her bed...who's not too threatening looking. But now whenever danger rears it's ugly head, Natsumi must swallow her modesty, and do the embarrassing dance to transform into Mii, the large breasted flower spirit of New Guinea's past.",
-        "poster": "https://image.tmdb.org/t/p/w500/4keBPopOGxSbokHDdXrbQwMyduz.jpg",
-        "background": "https://image.tmdb.org/t/p/original/ve823RQ03gL8dD4p2LVqr4m6Zqo.jpg",
-        "releaseInfo": "1997",
-        "genres": [
-          "Animation",
-          "Action & Adventure",
-          "Comedy"
-        ],
-        "tmdb_rating": 6.583,
-        "v": 4,
-        "refresh_after": "2027-01-02"
-      }
-    },
     "586": {
       "name": "[Dub] Jungle De Ikou",
       "romaji": "Janguru DE ikou!",
@@ -359,6 +360,46 @@
           "Comedy"
         ],
         "tmdb_rating": 6.8,
+        "v": 4,
+        "refresh_after": "2027-01-02"
+      }
+    },
+    "585": {
+      "name": "Jungle De Ikou",
+      "romaji": "Janguru DE ikou!",
+      "japanese": "ジャングルDEいこう!",
+      "summary": "Natsumi Rokudou,a spunky 10-year old girl from Japan receives a statue from her dad who's an archaeologist.  Little does Natsumi know that the statue houses Ongo,a terrible monster bent on world conquest.  In a dream,a strange old man warns Natsumi of Ongo's return,and gives her a necklace that will protect her from peril.",
+      "rating": "age_13_plus",
+      "simulcast": false,
+      "completed": false,
+      "start_at": "2026-12-17T18:00:00.000-08:00",
+      "season": "Subtitle",
+      "episodes": 0,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "2289",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/2289/large.jpg",
+        "episodes": 3,
+        "tmdb_type": "tv",
+        "tmdb_id": "102177",
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "tmdb:102177",
+        "imdb_id": "tt0297994",
+        "tvdb_id": "198501",
+        "description": "Natsumi Rokudou, a spunky 10 year old girl from Japan receives a strange statue from her dad who's an archaeologist. Little does Natsumi know that the statue houses Ongo, a terrible monster bent on world conquest. In a dream, a strange old man named Ahem warns Natsumi of Ongo's return, and gives her a necklace and tells her to do a sexually suggestive dance that will protect her from peril. Once Natsumi awakens, she finds Ongo on her bed...who's not too threatening looking. But now whenever danger rears it's ugly head, Natsumi must swallow her modesty, and do the embarrassing dance to transform into Mii, the large breasted flower spirit of New Guinea's past.",
+        "poster": "https://image.tmdb.org/t/p/w500/4keBPopOGxSbokHDdXrbQwMyduz.jpg",
+        "background": "https://image.tmdb.org/t/p/original/ve823RQ03gL8dD4p2LVqr4m6Zqo.jpg",
+        "releaseInfo": "1997",
+        "genres": [
+          "Animation",
+          "Action & Adventure",
+          "Comedy"
+        ],
+        "tmdb_rating": 6.583,
         "v": 4,
         "refresh_after": "2027-01-02"
       }
@@ -411,7 +452,7 @@
       "summary": "The Segua Kingdom is locked in an age-old war with the Ninteldo Empire for dominance of the land of Consume. Segua now finds itself on the defensive, but an unlikely hero has arisen in the form of a boy who brags about his breakneck speed.",
       "rating": "age_13_plus",
       "simulcast": false,
-      "completed": false,
+      "completed": true,
       "start_at": "2026-12-15T10:00:00.000-08:00",
       "season": "",
       "episodes": 0,
@@ -846,32 +887,6 @@
         "refresh_after": "2027-01-05"
       }
     },
-    "563": {
-      "name": "Ai No Kusabi",
-      "romaji": "Ai no Kusabi",
-      "japanese": "間の楔",
-      "summary": "The color of one’s hair determines social class on Amoi, and Iason Mink sits at the top of the pecking order as a \"blondie.\"  He draws unwanted scrutiny when he chooses to take on a \"pet\" with dark hair.  There are no taboos against those in the upper classes staking claim to lower-class, dark-haired, citizens, but the intensity of the  relationship begins to draw dangerous societal concerns.",
-      "rating": "age_16_plus",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-11-21T20:00:00.000-08:00",
-      "season": "Subtitle",
-      "episodes": 0,
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-12-29",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "649",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/649/large.jpg",
-        "episodes": 2,
-        "method": "kitsu-fribb",
-        "confidence": 1.0,
-        "id": "kitsu:649",
-        "v": 4,
-        "refresh_after": "2026-12-31"
-      }
-    },
     "564": {
       "name": "[Dub] Ai No Kusabi",
       "romaji": "Ai no Kusabi",
@@ -887,6 +902,32 @@
       "last_seen": "2026-12-29",
       "nsfw": false,
       "dubbed": true,
+      "enrichment": {
+        "kitsu_id": "649",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/649/large.jpg",
+        "episodes": 2,
+        "method": "kitsu-fribb",
+        "confidence": 1.0,
+        "id": "kitsu:649",
+        "v": 4,
+        "refresh_after": "2026-12-31"
+      }
+    },
+    "563": {
+      "name": "Ai No Kusabi",
+      "romaji": "Ai no Kusabi",
+      "japanese": "間の楔",
+      "summary": "The color of one’s hair determines social class on Amoi, and Iason Mink sits at the top of the pecking order as a \"blondie.\"  He draws unwanted scrutiny when he chooses to take on a \"pet\" with dark hair.  There are no taboos against those in the upper classes staking claim to lower-class, dark-haired, citizens, but the intensity of the  relationship begins to draw dangerous societal concerns.",
+      "rating": "age_16_plus",
+      "simulcast": false,
+      "completed": true,
+      "start_at": "2026-11-21T20:00:00.000-08:00",
+      "season": "Subtitle",
+      "episodes": 0,
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-12-29",
+      "nsfw": false,
+      "dubbed": false,
       "enrichment": {
         "kitsu_id": "649",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/649/large.jpg",
@@ -1375,21 +1416,21 @@
         "refresh_after": "2026-12-29"
       }
     },
-    "540": {
-      "name": "[Dub] Magical Witch Punie Chan",
+    "539": {
+      "name": "Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠(Dub)",
+      "japanese": "大魔法峠",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Dubbed",
+      "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-10-27",
       "last_seen": "2026-12-29",
       "nsfw": false,
-      "dubbed": true,
+      "dubbed": false,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -1415,21 +1456,21 @@
         "refresh_after": "2026-12-29"
       }
     },
-    "539": {
-      "name": "Magical Witch Punie Chan",
+    "540": {
+      "name": "[Dub] Magical Witch Punie Chan",
       "romaji": "Daimahoutouge",
-      "japanese": "大魔法峠",
+      "japanese": "大魔法峠(Dub)",
       "summary": "On the outside, Punie-chan looks like your average magical girl. She's a cheery princess from another land, she's attending school on Earth for the year, and she has an adorable animal sidekick. But cross her and prepare to pay the price. The sweet young lady becomes a merciless force of destruction, leaving bodies, utterly broken by her signature submission holds, in her righteous wake.",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-10-19T10:00:00.000-07:00",
-      "season": "Subtitle",
+      "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-10-27",
       "last_seen": "2026-12-29",
       "nsfw": false,
-      "dubbed": false,
+      "dubbed": true,
       "enrichment": {
         "kitsu_id": "830",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/830/large.jpg",
@@ -6959,12 +7000,13 @@
       "catalog_id": "oceanveil-home-newest",
       "name": "Newest Addition",
       "ids": [
+        "608",
         "595",
         "606",
         "591",
         "592",
-        "590",
         "589",
+        "590",
         "605",
         "585",
         "586",
@@ -6994,11 +7036,10 @@
         "546",
         "545",
         "543",
-        "539",
         "540",
+        "539",
         "527",
-        "530",
-        "529"
+        "530"
       ]
     },
     {
@@ -7209,15 +7250,16 @@
         "591",
         "590",
         "589",
+        "584",
         "594",
         "593",
-        "563",
         "564",
+        "563",
         "547",
         "546",
         "545",
-        "540",
         "539",
+        "540",
         "527",
         "530",
         "529",
@@ -7368,6 +7410,7 @@
       "catalog_id": "oceanveil-home-genre-5",
       "name": "Young Adult Section",
       "ids": [
+        "608",
         "595",
         "606",
         "592",
@@ -7387,8 +7430,8 @@
         "588",
         "583",
         "582",
-        "567",
         "568",
+        "567",
         "562",
         "561",
         "570",
@@ -7416,8 +7459,7 @@
         "517",
         "519",
         "526",
-        "506",
-        "524"
+        "506"
       ]
     },
     {
