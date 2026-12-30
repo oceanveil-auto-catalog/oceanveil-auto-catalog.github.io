@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_utc": "2026-12-30T10:45:50+00:00",
+  "updated_utc": "2026-12-30T23:39:53+00:00",
   "titles": {
     "608": {
       "name": "Munto",
@@ -201,8 +201,8 @@
           "Sci-Fi & Fantasy"
         ],
         "tmdb_rating": 5.5,
-        "refresh_after": "2026-12-29",
-        "v": 4
+        "v": 4,
+        "refresh_after": "2027-01-06"
       }
     },
     "590": {
@@ -816,7 +816,7 @@
       "summary": "Nanako is an inept apprentice nurse to the brilliant young Dr. Kyoji. For some reason, Nanako is always being targeted by various elements which makes Nanako wonder if she has done anything wrong. But there are certain secrets to Nanako's past that only Dr. Kyoji and his family know about.",
       "rating": "age_16_plus",
       "simulcast": false,
-      "completed": false,
+      "completed": true,
       "start_at": "2026-11-25T12:00:00.000-08:00",
       "season": "Subtitle",
       "episodes": 0,
@@ -855,7 +855,7 @@
       "summary": "Nanako is an inept apprentice nurse to the brilliant young Dr. Kyoji. For some reason, Nanako is always being targeted by various elements which makes Nanako wonder if she has done anything wrong. But there are certain secrets to Nanako's past that only Dr. Kyoji and his family know about.",
       "rating": "age_16_plus",
       "simulcast": false,
-      "completed": false,
+      "completed": true,
       "start_at": "2026-11-25T12:00:00.000-08:00",
       "season": "Dubbed",
       "episodes": 0,
@@ -1493,7 +1493,7 @@
         ],
         "tmdb_rating": 6.9,
         "v": 4,
-        "refresh_after": "2026-12-29"
+        "refresh_after": "2027-01-06"
       }
     },
     "527": {
@@ -1905,7 +1905,7 @@
       "dubbed": false,
       "enrichment": {
         "kitsu_id": "49877",
-        "kitsu_poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261222%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261222T101436Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=9b07d680b40daaa20578bcb9eae7273420a5cb19c84ec39a0fb593c403eea8ac",
+        "kitsu_poster": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261230%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261230T233951Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=6edc6db05a269b601ea8e038bc827e97c8a4e763530460ef4ce33c067fdbde5d",
         "episodes": 12,
         "tmdb_type": "tv",
         "tmdb_id": "283938",
@@ -1922,9 +1922,9 @@
           "Animation",
           "Comedy"
         ],
-        "tmdb_rating": 8.8,
+        "tmdb_rating": 8.1,
         "v": 4,
-        "refresh_after": "2026-12-29"
+        "refresh_after": "2027-01-06"
       }
     },
     "520": {
@@ -4074,7 +4074,7 @@
         ],
         "tmdb_rating": 7.4,
         "v": 4,
-        "refresh_after": "2026-12-29"
+        "refresh_after": "2027-01-06"
       }
     },
     "505": {
@@ -7174,6 +7174,8 @@
         "584",
         "594",
         "593",
+        "567",
+        "568",
         "564",
         "563",
         "547",
