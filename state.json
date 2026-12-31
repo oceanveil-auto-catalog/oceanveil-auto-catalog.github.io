@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_utc": "2026-12-31T10:56:39+00:00",
+  "updated_utc": "2026-12-31T23:39:18+00:00",
   "titles": {
     "608": {
       "name": "Munto",
@@ -1740,12 +1740,12 @@
         "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
         "releaseInfo": "2026",
         "tmdb_id": "336654",
-        "tmdb_rating": 6.7,
+        "tmdb_rating": 5.7,
         "tmdb_type": "tv",
         "tvdb_id": "477658",
         "episodes": 12,
         "v": 4,
-        "refresh_after": "2026-12-30"
+        "refresh_after": "2027-01-07"
       },
       "japanese": "彼女の友達（OA)",
       "episodes": 0
