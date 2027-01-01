@@ -1,7 +1,27 @@
 {
   "version": 2,
-  "updated_utc": "2027-01-01T11:07:16+00:00",
+  "updated_utc": "2027-01-01T23:43:49+00:00",
   "titles": {
+    "623": {
+      "name": "[Teasing] In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
+      "romaji": "Zonbi ga afureta sekai de oredake ga osowarenai",
+      "japanese": "ゾンビがあふれた世界で俺だけが襲われない（OA)",
+      "summary": "「The Unleashed Edition」Out of nowhere, zombies overrun the streets, tearing through the population as the world collapses in the blink of an eye. Amid the utter chaos is Yusuke Takemura—a man with a bizarre condition that makes him the only one the zombies won't touch. With ethics and morality completely gone, and his own safety guaranteed from any interference, Takemura doesn't step up to play the hero. Instead, he starts living purely by his own desires. Packed with a fresh premise and relentless twists, this zombie panic action series strips bare the true nature of life and lust!",
+      "rating": "age_16_plus",
+      "simulcast": true,
+      "completed": false,
+      "start_at": "2027-01-01T08:30:00.000-08:00",
+      "season": "",
+      "episodes": 0,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "refresh_after": "2027-01-02",
+        "v": 4
+      }
+    },
     "608": {
       "name": "Munto",
       "romaji": "MUNTO TV shirizu sora wo miageru shoujo no hitomi ni utsuru sekai",
@@ -123,21 +143,21 @@
         "v": 4
       }
     },
-    "592": {
-      "name": "[Dub] Holy Knight",
+    "591": {
+      "name": "Holy Knight",
       "romaji": "HOLY KNIGHT",
-      "japanese": "HOLY KNIGHT(Dub)",
+      "japanese": "HOLY KNIGHT",
       "summary": "Shinta is a student at an elite university in Tokyo.   One day he meets Lilith, a beautiful girl from Romania who has just transferred to the school.  This encounter changes Shinta's life, as he soon finds out that he is the last in a long line of vampire slayers,  and Lilith is, in fact, a vampire--his eternal foe!",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-12-21T18:00:00.000-08:00",
-      "season": "Dubbed",
+      "season": "Subtitle",
       "episodes": 0,
       "first_seen": "2026-12-22",
       "last_seen": "2027-01-01",
       "nsfw": false,
-      "dubbed": true,
+      "dubbed": false,
       "enrichment": {
         "kitsu_id": "6437",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/6437/large.jpg",
@@ -164,21 +184,21 @@
         "refresh_after": "2027-01-06"
       }
     },
-    "591": {
-      "name": "Holy Knight",
+    "592": {
+      "name": "[Dub] Holy Knight",
       "romaji": "HOLY KNIGHT",
-      "japanese": "HOLY KNIGHT",
+      "japanese": "HOLY KNIGHT(Dub)",
       "summary": "Shinta is a student at an elite university in Tokyo.   One day he meets Lilith, a beautiful girl from Romania who has just transferred to the school.  This encounter changes Shinta's life, as he soon finds out that he is the last in a long line of vampire slayers,  and Lilith is, in fact, a vampire--his eternal foe!",
       "rating": "age_16_plus",
       "simulcast": false,
       "completed": true,
       "start_at": "2026-12-21T18:00:00.000-08:00",
-      "season": "Subtitle",
+      "season": "Dubbed",
       "episodes": 0,
       "first_seen": "2026-12-22",
       "last_seen": "2027-01-01",
       "nsfw": false,
-      "dubbed": false,
+      "dubbed": true,
       "enrichment": {
         "kitsu_id": "6437",
         "kitsu_poster": "https://media.kitsu.app/anime/poster_images/6437/large.jpg",
@@ -324,46 +344,6 @@
         "refresh_after": "2027-01-07"
       }
     },
-    "586": {
-      "name": "[Dub] Jungle De Ikou",
-      "romaji": "Janguru DE ikou!",
-      "japanese": "ジャングルDEいこう!(Dub)",
-      "summary": "Natsumi Rokudou,a spunky 10-year old girl from Japan receives a statue from her dad who's an archaeologist.  Little does Natsumi know that the statue houses Ongo,a terrible monster bent on world conquest.  In a dream,a strange old man warns Natsumi of Ongo's return,and gives her a necklace that will protect her from peril.",
-      "rating": "age_13_plus",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-12-17T18:00:00.000-08:00",
-      "season": "Dubbed",
-      "episodes": 0,
-      "first_seen": "2026-12-18",
-      "last_seen": "2027-01-01",
-      "nsfw": false,
-      "dubbed": true,
-      "enrichment": {
-        "kitsu_id": "2289",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/2289/large.jpg",
-        "episodes": 3,
-        "tmdb_type": "tv",
-        "tmdb_id": "102177",
-        "method": "tmdb-title-search",
-        "confidence": 1.0,
-        "id": "tmdb:102177",
-        "imdb_id": "tt0297994",
-        "tvdb_id": "198501",
-        "description": "Natsumi Rokudou, a spunky 10 year old girl from Japan receives a strange statue from her dad who's an archaeologist. Little does Natsumi know that the statue houses Ongo, a terrible monster bent on world conquest. In a dream, a strange old man named Ahem warns Natsumi of Ongo's return, and gives her a necklace and tells her to do a sexually suggestive dance that will protect her from peril. Once Natsumi awakens, she finds Ongo on her bed...who's not too threatening looking. But now whenever danger rears it's ugly head, Natsumi must swallow her modesty, and do the embarrassing dance to transform into Mii, the large breasted flower spirit of New Guinea's past.",
-        "poster": "https://image.tmdb.org/t/p/w500/4keBPopOGxSbokHDdXrbQwMyduz.jpg",
-        "background": "https://image.tmdb.org/t/p/original/ve823RQ03gL8dD4p2LVqr4m6Zqo.jpg",
-        "releaseInfo": "1997",
-        "genres": [
-          "Animation",
-          "Action & Adventure",
-          "Comedy"
-        ],
-        "tmdb_rating": 6.8,
-        "v": 4,
-        "refresh_after": "2027-01-02"
-      }
-    },
     "585": {
       "name": "Jungle De Ikou",
       "romaji": "Janguru DE ikou!",
@@ -400,6 +380,46 @@
           "Comedy"
         ],
         "tmdb_rating": 6.583,
+        "v": 4,
+        "refresh_after": "2027-01-02"
+      }
+    },
+    "586": {
+      "name": "[Dub] Jungle De Ikou",
+      "romaji": "Janguru DE ikou!",
+      "japanese": "ジャングルDEいこう!(Dub)",
+      "summary": "Natsumi Rokudou,a spunky 10-year old girl from Japan receives a statue from her dad who's an archaeologist.  Little does Natsumi know that the statue houses Ongo,a terrible monster bent on world conquest.  In a dream,a strange old man warns Natsumi of Ongo's return,and gives her a necklace that will protect her from peril.",
+      "rating": "age_13_plus",
+      "simulcast": false,
+      "completed": true,
+      "start_at": "2026-12-17T18:00:00.000-08:00",
+      "season": "Dubbed",
+      "episodes": 0,
+      "first_seen": "2026-12-18",
+      "last_seen": "2027-01-01",
+      "nsfw": false,
+      "dubbed": true,
+      "enrichment": {
+        "kitsu_id": "2289",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/2289/large.jpg",
+        "episodes": 3,
+        "tmdb_type": "tv",
+        "tmdb_id": "102177",
+        "method": "tmdb-title-search",
+        "confidence": 1.0,
+        "id": "tmdb:102177",
+        "imdb_id": "tt0297994",
+        "tvdb_id": "198501",
+        "description": "Natsumi Rokudou, a spunky 10 year old girl from Japan receives a strange statue from her dad who's an archaeologist. Little does Natsumi know that the statue houses Ongo, a terrible monster bent on world conquest. In a dream, a strange old man named Ahem warns Natsumi of Ongo's return, and gives her a necklace and tells her to do a sexually suggestive dance that will protect her from peril. Once Natsumi awakens, she finds Ongo on her bed...who's not too threatening looking. But now whenever danger rears it's ugly head, Natsumi must swallow her modesty, and do the embarrassing dance to transform into Mii, the large breasted flower spirit of New Guinea's past.",
+        "poster": "https://image.tmdb.org/t/p/w500/4keBPopOGxSbokHDdXrbQwMyduz.jpg",
+        "background": "https://image.tmdb.org/t/p/original/ve823RQ03gL8dD4p2LVqr4m6Zqo.jpg",
+        "releaseInfo": "1997",
+        "genres": [
+          "Animation",
+          "Action & Adventure",
+          "Comedy"
+        ],
+        "tmdb_rating": 6.8,
         "v": 4,
         "refresh_after": "2027-01-02"
       }
@@ -809,45 +829,6 @@
         "refresh_after": "2027-01-06"
       }
     },
-    "567": {
-      "name": "Amazing Nurse Nanako",
-      "romaji": "Nanako kaitai shinsho",
-      "japanese": "菜々子解体新書",
-      "summary": "Nanako is an inept apprentice nurse to the brilliant young Dr. Kyoji. For some reason, Nanako is always being targeted by various elements which makes Nanako wonder if she has done anything wrong. But there are certain secrets to Nanako's past that only Dr. Kyoji and his family know about.",
-      "rating": "age_16_plus",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-11-25T12:00:00.000-08:00",
-      "season": "Subtitle",
-      "episodes": 0,
-      "first_seen": "2026-11-26",
-      "last_seen": "2027-01-01",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "723",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/723/large.jpg",
-        "episodes": 6,
-        "tmdb_type": "tv",
-        "tmdb_id": "18960",
-        "method": "tmdb-title-search",
-        "confidence": 1.0,
-        "id": "tmdb:18960",
-        "imdb_id": "tt0331581",
-        "tvdb_id": "84957",
-        "description": "Nanako Shichigusa (16) works as a maid in the hospital of Dr. Kyogi Ogami. Nanako is a classic ditzy slapstick protagonist who tends to accidentally break things and do everything wrong. Ogami treats her frequently in a cruel or heartless manner—threatening her, yelling at her and even subjecting her to physical abuse—yet at the climax of every episode he comes through to rescue her from whatever predicament she got herself into. Much of the series revolves around the relationship between Nanako and Ogami—his mean veneer, her faith in him, and how he alternates between the evil mad scientist archetype and the knight in shining armor archetype.",
-        "poster": "https://image.tmdb.org/t/p/w500/tAk7iDTzuiz9BlhSfXUDM4HcV0S.jpg",
-        "background": "https://image.tmdb.org/t/p/original/sovPUhop8P5UnjrsHVOVwScvmyr.jpg",
-        "releaseInfo": "1999",
-        "genres": [
-          "Animation",
-          "Comedy"
-        ],
-        "tmdb_rating": 5.2,
-        "v": 4,
-        "refresh_after": "2027-01-04"
-      }
-    },
     "568": {
       "name": "[Dub] Amazing Nurse Nanako",
       "romaji": "Nanako kaitai shinsho",
@@ -885,6 +866,45 @@
         "tmdb_rating": 5.2,
         "v": 4,
         "refresh_after": "2027-01-05"
+      }
+    },
+    "567": {
+      "name": "Amazing Nurse Nanako",
+      "romaji": "Nanako kaitai shinsho",
+      "japanese": "菜々子解体新書",
+      "summary": "Nanako is an inept apprentice nurse to the brilliant young Dr. Kyoji. For some reason, Nanako is always being targeted by various elements which makes Nanako wonder if she has done anything wrong. But there are certain secrets to Nanako's past that only Dr. Kyoji and his family know about.",
+      "rating": "age_16_plus",
+      "simulcast": false,
+      "completed": true,
+      "start_at": "2026-11-25T12:00:00.000-08:00",
+      "season": "Subtitle",
+      "episodes": 0,
+      "first_seen": "2026-11-26",
+      "last_seen": "2027-01-01",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "723",
+        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/723/large.jpg",
+        "episodes": 6,
+        "tmdb_type": "tv",
+        "tmdb_id": "18960",
+        "method": "tmdb-title-search",
+        "confidence": 1.0,
+        "id": "tmdb:18960",
+        "imdb_id": "tt0331581",
+        "tvdb_id": "84957",
+        "description": "Nanako Shichigusa (16) works as a maid in the hospital of Dr. Kyogi Ogami. Nanako is a classic ditzy slapstick protagonist who tends to accidentally break things and do everything wrong. Ogami treats her frequently in a cruel or heartless manner—threatening her, yelling at her and even subjecting her to physical abuse—yet at the climax of every episode he comes through to rescue her from whatever predicament she got herself into. Much of the series revolves around the relationship between Nanako and Ogami—his mean veneer, her faith in him, and how he alternates between the evil mad scientist archetype and the knight in shining armor archetype.",
+        "poster": "https://image.tmdb.org/t/p/w500/tAk7iDTzuiz9BlhSfXUDM4HcV0S.jpg",
+        "background": "https://image.tmdb.org/t/p/original/sovPUhop8P5UnjrsHVOVwScvmyr.jpg",
+        "releaseInfo": "1999",
+        "genres": [
+          "Animation",
+          "Comedy"
+        ],
+        "tmdb_rating": 5.2,
+        "v": 4,
+        "refresh_after": "2027-01-04"
       }
     },
     "564": {
@@ -936,7 +956,7 @@
         "confidence": 1.0,
         "id": "kitsu:649",
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       }
     },
     "561": {
@@ -1968,50 +1988,6 @@
         "refresh_after": "2027-01-06"
       }
     },
-    "532": {
-      "name": "Persona4 the ANIMATION",
-      "romaji": "Perusona4",
-      "japanese": "ペルソナ4",
-      "summary": "\"Hey, have you heard of the Midnight Channel?\" Due to family circumstances, Yu Narukami moves from the city to the rural town of Inaba, where his uncle lives. A quiet townscape, a fading shopping district, and a large shopping mall where local youths gather...",
-      "rating": "age_13_plus",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-09-26T18:00:00.000-07:00",
-      "season": "Main",
-      "episodes": 0,
-      "first_seen": "2026-10-27",
-      "last_seen": "2027-01-01",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "6255",
-        "anilist_id": "10588",
-        "mal_id": "10588",
-        "anidb_id": "8378",
-        "episodes": 25,
-        "tmdb_type": "tv",
-        "tmdb_id": "46388",
-        "method": "tmdb-title-search",
-        "confidence": 0.978,
-        "id": "tmdb:46388",
-        "imdb_id": "tt2387612",
-        "tvdb_id": "252232",
-        "description": "When Yu Narukami moves to the rural country town of Inaba to live with his uncle while his parents are away on business, he's expecting a lot more peace and quiet than he's been used to in the big city. Instead, the peace has been shattered as a rash of mysterious murders and kidnappings sweep the countryside. With the police stymied, Yu finds himself joining with a group of seven other teenagers in a desperate bid to solve the mystery. A mystery that is somehow connected to both the local weather patterns and a strange TV world which Yu, his friends and the enigmatic killer can all enter.",
-        "poster": "https://image.tmdb.org/t/p/w500/pNqWrcUbJgBqiefyTGxRl0NQ9NK.jpg",
-        "background": "https://image.tmdb.org/t/p/original/aPQ1ul1PLbYsC0VjcIOaofH7AZ2.jpg",
-        "releaseInfo": "2011",
-        "genres": [
-          "Animation",
-          "Sci-Fi & Fantasy",
-          "Action & Adventure",
-          "Mystery",
-          "Crime"
-        ],
-        "tmdb_rating": 7.464,
-        "v": 4,
-        "refresh_after": "2027-01-06"
-      }
-    },
     "517": {
       "name": "[Dub] Thermae Romae",
       "romaji": "Terumae - romae",
@@ -2289,7 +2265,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/y3gE67auOFwfS4zLTFKu4VZvb1a.jpg",
         "releaseInfo": "2026",
         "tmdb_id": "334779",
-        "tmdb_rating": 5.8,
+        "tmdb_rating": 6.2,
         "tmdb_type": "tv",
         "tvdb_id": "473125",
         "anilist_id": "206774",
@@ -2305,7 +2281,7 @@
         ],
         "anilist_year": "2026",
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす（OA)",
       "episodes": 0
@@ -4003,7 +3979,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/dsaYRfBviInhrulwtHOyg1KB4ct.jpg",
         "releaseInfo": "2022",
         "tmdb_id": "207840",
-        "tmdb_rating": 6.9,
+        "tmdb_rating": 7.0,
         "tmdb_type": "tv",
         "tvdb_id": "423395",
         "mal_id": "52717",
@@ -4019,7 +3995,7 @@
         ],
         "anilist_year": "2022",
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "ハーレムきゃんぷっ！(OA)(Dub)",
       "episodes": 0
@@ -4104,10 +4080,10 @@
           "Animation",
           "Comedy"
         ],
-        "tmdb_rating": 5.462,
+        "tmdb_rating": 5.5,
         "episodes": 8,
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "まりかちゃんのこうかんどはぶっこわれている（Dub）（OA）",
       "episodes": 0
@@ -4142,7 +4118,7 @@
         "confidence": 0.95,
         "id": "anilist:113417",
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "おーばーふろぉ(OA)(Dub)",
       "episodes": 0
@@ -4767,7 +4743,7 @@
         "confidence": 0.95,
         "id": "anilist:182531",
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "ギルティホール(OA)(Dub)",
       "episodes": 0
@@ -4800,7 +4776,7 @@
         "genres": [
           "Animation"
         ],
-        "tmdb_rating": 6.768,
+        "tmdb_rating": 6.798,
         "mal_id": "57470",
         "episodes": 8,
         "anilist_id": "170913",
@@ -4812,7 +4788,7 @@
         ],
         "anilist_year": "2024",
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "悶えてよアダムくん(Dub)(OA)",
       "episodes": 0
@@ -4896,7 +4872,7 @@
         ],
         "anilist_year": "2025",
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "デキちゃうまで婚(Dub)(OA)",
       "episodes": 0
@@ -5477,6 +5453,50 @@
       "japanese": "嫌な顔されながらおパンツ見せてもらいたい",
       "episodes": 0
     },
+    "532": {
+      "name": "Persona4 the ANIMATION",
+      "romaji": "Perusona4",
+      "japanese": "ペルソナ4",
+      "summary": "\"Hey, have you heard of the Midnight Channel?\" Due to family circumstances, Yu Narukami moves from the city to the rural town of Inaba, where his uncle lives. A quiet townscape, a fading shopping district, and a large shopping mall where local youths gather...",
+      "rating": "age_13_plus",
+      "simulcast": false,
+      "completed": true,
+      "start_at": "2026-09-26T18:00:00.000-07:00",
+      "season": "Main",
+      "episodes": 0,
+      "first_seen": "2026-10-27",
+      "last_seen": "2027-01-01",
+      "nsfw": false,
+      "dubbed": false,
+      "enrichment": {
+        "kitsu_id": "6255",
+        "anilist_id": "10588",
+        "mal_id": "10588",
+        "anidb_id": "8378",
+        "episodes": 25,
+        "tmdb_type": "tv",
+        "tmdb_id": "46388",
+        "method": "tmdb-title-search",
+        "confidence": 0.978,
+        "id": "tmdb:46388",
+        "imdb_id": "tt2387612",
+        "tvdb_id": "252232",
+        "description": "When Yu Narukami moves to the rural country town of Inaba to live with his uncle while his parents are away on business, he's expecting a lot more peace and quiet than he's been used to in the big city. Instead, the peace has been shattered as a rash of mysterious murders and kidnappings sweep the countryside. With the police stymied, Yu finds himself joining with a group of seven other teenagers in a desperate bid to solve the mystery. A mystery that is somehow connected to both the local weather patterns and a strange TV world which Yu, his friends and the enigmatic killer can all enter.",
+        "poster": "https://image.tmdb.org/t/p/w500/pNqWrcUbJgBqiefyTGxRl0NQ9NK.jpg",
+        "background": "https://image.tmdb.org/t/p/original/aPQ1ul1PLbYsC0VjcIOaofH7AZ2.jpg",
+        "releaseInfo": "2011",
+        "genres": [
+          "Animation",
+          "Sci-Fi & Fantasy",
+          "Action & Adventure",
+          "Mystery",
+          "Crime"
+        ],
+        "tmdb_rating": 7.464,
+        "v": 4,
+        "refresh_after": "2027-01-06"
+      }
+    },
     "483": {
       "name": "Hanayamata",
       "romaji": "Hanayamata",
@@ -5639,7 +5659,7 @@
         ],
         "anilist_year": "2026",
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "有栖川煉ってホントは女なんだよね。(OA)",
       "episodes": 0
@@ -5765,7 +5785,7 @@
         "genres": [
           "Animation"
         ],
-        "tmdb_rating": 6.9,
+        "tmdb_rating": 6.875,
         "mal_id": "57789",
         "episodes": 8,
         "anilist_id": "173240",
@@ -5779,7 +5799,7 @@
         ],
         "anilist_year": "2024",
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "当て馬キャラのくせして、スパダリ王子に寵愛されています。(OA)",
       "episodes": 0
@@ -6428,49 +6448,10 @@
         "mal_id": "42517",
         "episodes": 3,
         "v": 4,
-        "refresh_after": "2026-12-31"
+        "refresh_after": "2027-01-08"
       },
       "japanese": "オオカミさんは食べられたい(OA)",
       "episodes": 0
-    },
-    "506": {
-      "name": "YURU YURI San☆Hi!",
-      "romaji": "Yuru yuri sanki",
-      "japanese": "ゆるゆり3期",
-      "summary": "The Amusement Club, a club run by Akari Akaza, Kyoko Toshino, Yui Funami, and Chinatsu Yoshikawa. The Student Council, which has set its sights on them keeps meddling in their affairs, or so it seems. The laid-back story brimming with love is back! Guaranteed to give you the energy to face tomorrow with a smile :)",
-      "rating": "pg",
-      "simulcast": false,
-      "completed": true,
-      "start_at": "2026-09-14T15:00:00.000-07:00",
-      "season": "Season3",
-      "episodes": 0,
-      "first_seen": "2026-10-27",
-      "last_seen": "2027-01-01",
-      "nsfw": false,
-      "dubbed": false,
-      "enrichment": {
-        "kitsu_id": "10742",
-        "kitsu_poster": "https://media.kitsu.app/anime/poster_images/10742/large.jpg",
-        "episodes": 12,
-        "tmdb_type": "tv",
-        "tmdb_id": "52891",
-        "method": "kitsu-fribb",
-        "confidence": 1.0,
-        "id": "tmdb:52891",
-        "imdb_id": "tt2785038",
-        "tvdb_id": "250022",
-        "description": "On her first day attending the all-girls Nanamori Middle School in Takaoka, Toyama Akaza Akari oversleeps, to be awakened by her one-year-senior childhood friends: the level-headed Funami Yui and the often self-centered Toshinou Kyouko. Planning on exciting club activities at school, Akari joins the club her older friends have set up. But as it turns out Kyouko and Yui simply took over the former room of the now defunct tea ceremony club for their own Amusement Club. In regard to what the club does, Kyouko explains: \"We just hang out and do whatever we want!\" This is not exactly what the helpful and energetic Akari had hoped for. Surprisingly a few days later Yoshikawa Chinatsu joins the club even though she mistook it for the former tea ceremony club.\n\nAnd so the four fun-loving girls could enjoy spending their spare time at the club were it not for the student council, in person of vice president Sugiura Ayano, who does her very best to shut down this unauthorized club.",
-        "poster": "https://image.tmdb.org/t/p/w500/syLTfsI9B1JzvKz27btK0xK97Y8.jpg",
-        "background": "https://image.tmdb.org/t/p/original/dw577aCpZs62KpZ5osWcZuRVplv.jpg",
-        "releaseInfo": "2011",
-        "genres": [
-          "Animation",
-          "Comedy"
-        ],
-        "tmdb_rating": 7.734,
-        "v": 4,
-        "refresh_after": "2027-01-06"
-      }
     },
     "481": {
       "name": "DRAMAtical Murder",
@@ -6974,11 +6955,12 @@
       "catalog_id": "oceanveil-home-simulcast",
       "name": "SimulCast Lineup : New Every Week 📅",
       "ids": [
+        "623",
         "602",
         "566",
         "544",
-        "536",
         "538",
+        "536",
         "534",
         "542",
         "524",
@@ -6989,6 +6971,7 @@
       "catalog_id": "oceanveil-home-newest",
       "name": "Newest Addition",
       "ids": [
+        "623",
         "608",
         "595",
         "606",
@@ -6997,8 +6980,8 @@
         "589",
         "590",
         "605",
-        "585",
         "586",
+        "585",
         "598",
         "584",
         "597",
@@ -7009,10 +6992,10 @@
         "588",
         "583",
         "582",
-        "567",
         "568",
-        "564",
+        "567",
         "563",
+        "564",
         "561",
         "562",
         "547",
@@ -7027,8 +7010,7 @@
         "543",
         "540",
         "539",
-        "527",
-        "530"
+        "527"
       ]
     },
     {
@@ -7235,17 +7217,17 @@
       "catalog_id": "oceanveil-home-completed",
       "name": "Completed",
       "ids": [
-        "592",
         "591",
+        "592",
         "590",
         "589",
-        "586",
         "585",
+        "586",
         "584",
         "594",
         "593",
-        "567",
         "568",
+        "567",
         "564",
         "563",
         "547",
@@ -7264,7 +7246,6 @@
         "528",
         "542",
         "520",
-        "532",
         "517",
         "498",
         "502",
@@ -7352,6 +7333,7 @@
         "349",
         "269",
         "268",
+        "532",
         "483",
         "486",
         "304"
@@ -7408,16 +7390,17 @@
       "catalog_id": "oceanveil-home-genre-5",
       "name": "Young Adult Section",
       "ids": [
+        "623",
         "608",
         "595",
         "606",
-        "592",
         "591",
+        "592",
         "590",
         "589",
         "605",
-        "586",
         "585",
+        "586",
         "598",
         "584",
         "597",
@@ -7456,8 +7439,7 @@
         "532",
         "517",
         "519",
-        "526",
-        "506"
+        "526"
       ]
     },
     {
